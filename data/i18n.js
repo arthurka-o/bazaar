@@ -142,8 +142,8 @@ window.I18N = {
         "title": "Robot Reachy Mini Lite",
         "category": "Elektronika",
         "condition": "Jak nowy",
-        "description": "Humanoid na biurko od Pollen Robotics, open source. 9 serw, głowa 6-DOF, kamera szerokokątna 12 MP, 4 mikrofony, głośnik 5 W. Działa z własnego komputera przez USB-C. Kupiłem, pobawiłem się, przeprowadzam się, więc sprzedaję.",
-        "marketNote": "sklep Pollen, €350",
+        "description": "Humanoid na biurko od Pollen Robotics, open source. 9 serw, głowa 6-DOF, kamera szerokokątna 12 MP, 4 mikrofony, głośnik 5 W. Działa z własnego komputera przez USB-C. Sprzedaję, bo ma dużo ruchomych części i boję się go wieźć przy przeprowadzce.",
+        "marketNote": "€350 bez VAT i wysyłki, do 90 dni oczekiwania",
         "details": [
           {
             "label": "Wersja",

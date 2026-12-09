@@ -49,9 +49,9 @@ window.ITEMS = [
     price: 1400,
     marketPrice: 1560,
     marketBasis: "new",
-    marketNote: "Pollen store, €350",
+    marketNote: "€350 before VAT and shipping, up to 90 days wait",
     marketSource: "https://store.pollen-robotics.com/products/reachy-mini-lite-version",
-    description: "Open-source desktop humanoid by Pollen Robotics. 9 servos, 6-DOF head, 12 MP wide camera, 4 mics, 5 W speaker. Runs from your own computer over USB-C. Bought it, played with it, moving so it goes.",
+    description: "Open-source desktop humanoid by Pollen Robotics. 9 servos, 6-DOF head, 12 MP wide camera, 4 mics, 5 W speaker. Runs from your own computer over USB-C. Selling it because it has a lot of moving parts and I don't want to risk it in the move.",
     photos: ["images/items/reachy-mini-1.webp"],
     details: [
       { label: "Version", value: "Reachy Mini Lite" },
