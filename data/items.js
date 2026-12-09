@@ -2,6 +2,7 @@
    id       unique; becomes the share link: index.html#item/your-id
    price    number; leave it out to show "Price on request"
    status   "available" | "reserved" | "sold"
+   hidden   optional true; keeps the block here but leaves it off the site
    photos   optional list of paths; without one the card gets a typographic placeholder
    productUrl optional link to the product page
    marketPrice optional number; what the thing costs new or used today, shown as a reference
@@ -320,6 +321,7 @@ window.ITEMS = [
     category: "Games",
     condition: "Used, complete",
     status: "available",
+    hidden: true,
     productUrl: "https://mepel.pl/the-binding-of-isaac-four-souls-big-boi-box",
     price: 600,
     marketPrice: 280,
@@ -365,6 +367,7 @@ window.ITEMS = [
     category: "Art",
     condition: "Used",
     status: "available",
+    hidden: true,
     description: "Canvas work for the home. Count, size and style still being unpacked — message me and I'll send photos.",
     photos: [],
   },

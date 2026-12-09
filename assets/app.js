@@ -3,7 +3,7 @@
   "use strict";
 
   const seller = window.SELLER || {};
-  const items = (Array.isArray(window.ITEMS) ? window.ITEMS : []).filter((item) => item && item.id && item.title);
+  const items = (Array.isArray(window.ITEMS) ? window.ITEMS : []).filter((item) => item && item.id && item.title && !item.hidden);
   const indexById = new Map(items.map((item, i) => [item.id, i]));
 
   const $ = (selector, root = document) => root.querySelector(selector);
