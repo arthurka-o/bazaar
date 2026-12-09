@@ -96,14 +96,14 @@ window.ITEMS = [
     marketBasis: "new",
     marketNote: "at decofire.pl",
     marketSource: "https://decofire.pl/grospol-fotel-biurowy-ergohuman-2-luxury-gs-black",
-    description: "Ergohuman 2 Luxury in grey mesh with light leather armrests. Headrest, adjustable lumbar, tilt and height. Not in perfect shape: the cable that releases the back tilt from the flap under the seat has snapped. The tilt still works through the button in the left armrest that locks and releases it, just not as smoothly as it should. The cable is a cheap part on AliExpress and I meant to take the chair apart and swap it, but there is no time before the move. It is still very comfortable and I recommend it to anyone. Heavy and well built, needs two people to carry.",
+    description: "Ergohuman 2 Luxury in grey mesh with light leather armrests. Headrest, adjustable lumbar, tilt and height. Not in perfect shape: the cable of the lever under the seat has snapped, so the lever no longer releases the back tilt. The tilt still works: there is a button in the left armrest that locks and releases it, just not as smoothly as it should. The cable is a cheap part on AliExpress, and I planned to take the chair apart and replace it, but there is no time before the move. It is still very comfortable and I recommend it to anyone. Heavy and well built, needs two people to carry.",
     photos: [
       "images/items/ergohuman-chair-1.webp",
       "images/items/ergohuman-chair-2.webp",
     ],
     details: [
       { label: "Model", value: "Ergohuman 2 Luxury" },
-      { label: "Tilt", value: "works from the armrest, release cable snapped" },
+      { label: "Tilt", value: "works from the armrest, lever cable snapped" },
     ],
   },
   {

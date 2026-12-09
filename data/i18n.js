@@ -180,7 +180,7 @@ window.I18N = {
         "title": "Fotel biurowy Ergohuman 2 Luxury",
         "category": "Meble",
         "condition": "Używany, pękła linka odchylania",
-        "description": "Ergohuman 2 Luxury, szara siatka, jasne skórzane podłokietniki. Zagłówek, regulacja odcinka lędźwiowego, odchylanie i regulacja wysokości. Nie jest w idealnym stanie: pękła linka, która zwalnia odchylanie oparcia po naciśnięciu klapki pod siedziskiem. Odchylanie nadal działa dzięki przyciskowi w lewym podłokietniku, który je blokuje i zwalnia, tylko nie tak płynnie, jak powinno. Linka to tania część z AliExpress i miałem rozebrać fotel, żeby ją wymienić, ale przed przeprowadzką nie ma na to czasu. Poza tym jest bardzo wygodny i polecam go każdemu. Ciężki i solidnie zrobiony, do wniesienia potrzebne dwie osoby.",
+        "description": "Ergohuman 2 Luxury, szara siatka, jasne skórzane podłokietniki. Zagłówek, regulacja odcinka lędźwiowego, odchylanie i regulacja wysokości. Nie jest w idealnym stanie: pękła linka dźwigni pod siedziskiem, więc dźwignia nie zwalnia już odchylania oparcia. Odchylanie nadal działa: w lewym podłokietniku jest przycisk, który je blokuje i zwalnia, tylko nie tak płynnie, jak powinno. Linka to tania część z AliExpress, miałem rozebrać fotel i ją wymienić, ale przed przeprowadzką nie ma na to czasu. Poza tym jest bardzo wygodny i polecam go każdemu. Ciężki i solidnie zrobiony, do wniesienia potrzebne dwie osoby.",
         "marketNote": "na decofire.pl",
         "details": [
           {
@@ -189,7 +189,7 @@ window.I18N = {
           },
           {
             "label": "Odchylanie",
-            "value": "działa z podłokietnika, pękła linka zwalniająca"
+            "value": "działa z podłokietnika, pękła linka dźwigni"
           }
         ]
       },
