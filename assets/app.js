@@ -276,10 +276,10 @@
     try { host = new URL(item.marketSource).hostname.replace(/^www\./, ""); } catch { host = ""; }
     const euro = Number(item.marketEuro) > 0 ? ` <span class="detail-market-euro">(€${escapeHTML(item.marketEuro)})</span>` : "";
     const source = item.marketSource && host
-      ? ` <a href="${escapeHTML(item.marketSource)}" target="_blank" rel="noopener">${escapeHTML(host)}</a>`
+      ? `<a class="detail-market-source" href="${escapeHTML(item.marketSource)}" target="_blank" rel="noopener">${escapeHTML(host)}</a>`
       : "";
     const note = item.marketNote ? `<span class="detail-market-note"> · ${escapeHTML(item.marketNote)}</span>` : "";
-    return `<p class="detail-market">${escapeHTML(label)} ${escapeHTML(money(value))}${euro}${source}${note}</p>`;
+    return `<p class="detail-market"><span class="detail-market-main">${escapeHTML(label)} ${escapeHTML(money(value))}${euro}${note}</span>${source}</p>`;
   }
 
   function detailHTML(item) {

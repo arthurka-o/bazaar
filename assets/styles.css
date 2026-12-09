@@ -657,12 +657,18 @@ a { color: inherit; }
 .specs dd { margin: 0; text-align: right; }
 
 .detail-market {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .9rem;
   margin: .55rem 0 0;
   font-family: var(--mono);
   font-size: .6rem;
   letter-spacing: .05em;
   color: var(--ink-soft);
 }
+.detail-market-main { flex: 1 1 auto; min-width: 0; }
+.detail-market-source { flex: none; margin-left: auto; }
 .detail-market a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 2px; }
 .detail-market a:hover { color: var(--accent); }
 .detail-market-euro { color: var(--ink); }
