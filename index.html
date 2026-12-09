@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I got banned on OLX - moving sale in Warsaw</title>
+  <meta name="description" content="I got banned on OLX, so I made this site to sell my stuff before moving. 3D printer, standing desk, monitors, robot, scooter and more. Pickup in Warsaw.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f2ebdd">
+  <meta property="og:title" content="I got banned on OLX">
+  <meta property="og:description" content="Selling my stuff before moving. Pickup in Warsaw, first come first served.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e8481f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#catalogue">Skip to the goods</a>
+
+  <header class="masthead">
+    <div class="header-art" aria-hidden="true">
+      <img src="images/warsaw-artdeco-2400.webp"
+           srcset="images/warsaw-artdeco-1200.webp 1200w, images/warsaw-artdeco-2400.webp 2400w"
+           sizes="100vw" alt="" width="2400" height="1028" decoding="async">
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="hero-star" aria-hidden="true">&#10035;</span>
+        <h1>
+          <span class="line">I got banned</span>
+          <span class="line">on <em>OLX</em><span class="accent">.</span></span>
+        </h1>
+        <div class="hero-meta">
+          <div>
+            <p class="hero-note">So I created this website to sell my stuff before moving.</p>
+            <p class="hero-fine">Pickup in Warsaw &middot; cash, BLIK or transfer &middot; prices are final</p>
+            <p class="hero-links">
+              <a class="hero-link" href="https://t.me/arthurka_o" target="_blank" rel="noopener">
+                <svg class="hero-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="10.5" fill="var(--accent)" stroke="var(--ink)" stroke-width="1.6"/>
+                  <path d="M18.4 6.5 5.2 11.6c-.9.35-.87.86-.14 1.08l3.1 1 1.2 3.8c.15.4.08.55.5.55.33 0 .47-.15.65-.32l1.56-1.5 3.2 2.36c.58.33 1 .16 1.17-.54l2.1-9.8c.2-.8-.3-1.16-.94-.84Z" fill="var(--paper)"/>
+                </svg>
+                <span>Telegram</span>
+              </a>
+              <a class="hero-link" href="mailto:buy@arthurka.eu">
+                <svg class="hero-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="10.5" fill="var(--accent)" stroke="var(--ink)" stroke-width="1.6"/>
+                  <rect x="6.4" y="8.3" width="11.2" height="7.4" rx=".6" fill="none" stroke="var(--paper)" stroke-width="1.5"/>
+                  <path d="m6.6 8.9 5.4 4 5.4-4" fill="none" stroke="var(--paper)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>buy@arthurka.eu</span>
+              </a>
+            </p>
+          </div>
+          <aside class="stamp-card" id="stamp-card" aria-label="Time until moving day">
+            <span class="label">All this stuff goes in the bin in</span>
+            <span class="big" id="countdown">20 days</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="ticker-track"></div>
+    </div>
+
+    <section class="section" id="catalogue">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>What's left.</h2>
+          </div>
+        </div>
+
+        <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+        <div class="grid" id="grid"></div>
+        <div class="empty" id="empty" hidden>
+          <strong>Nothing in that pile.</strong>
+          <p>Try another word, or <button type="button" class="linkish" id="reset">show everything</button>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" hidden>
+      <div class="wrap">
+        <div class="contact-links" id="contact-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span><strong>Moving sale.</strong> Warsaw.</span>
+      <span>No shipping &middot; no returns &middot; bring a van</span>
+      <span id="sample-note" class="sample-note" hidden>Sample catalogue &mdash; swap in your own things in data/items.js</span>
+      <span>&copy; <span id="year">2026</span></span>
+    </div>
+  </footer>
+
+  <dialog class="item-dialog" id="item-dialog" aria-labelledby="detail-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Close">&times;</button>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <script src="data/seller.js"></script>
+  <script src="data/items.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

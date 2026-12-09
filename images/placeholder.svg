@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Photo coming soon">
+  <defs>
+    <pattern id="hatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#1b1813" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#e7ddc8"/>
+  <rect width="800" height="600" fill="url(#hatch)"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#1b1813" stroke-opacity=".28" stroke-dasharray="4 7"/>
+  <g fill="none" stroke="#1b1813" stroke-opacity=".55" stroke-width="3">
+    <rect x="352" y="244" width="96" height="72" rx="4"/>
+    <circle cx="400" cy="280" r="22"/>
+    <path d="M368 244l10-14h44l10 14"/>
+  </g>
+  <text x="400" y="360" text-anchor="middle" font-family="monospace" font-size="20" letter-spacing="7" fill="#1b1813" fill-opacity=".55">PHOTO SOON</text>
+</svg>
