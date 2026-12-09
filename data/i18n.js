@@ -163,7 +163,7 @@ window.I18N = {
         "title": "Biurko stojące FlexiSpot, 160 × 80 cm",
         "category": "Meble",
         "condition": "Używany, dobry",
-        "description": "Elektryczne biurko stojące na czteronożnej ramie E2Q z białym blatem E7Q. Dwa silniki, pamięć ustawień, pracuje cicho. Pierwsze zdjęcie przy 73 cm, zbliżenie panelu pokazuje 73,0, a ostatnie zdjęcie przy 104 cm. Biurko podnosi się do 123 cm, czyli około 125 cm do powierzchni blatu.",
+        "description": "Elektryczne biurko stojące na czteronożnej ramie E2Q z białym blatem E7Q. Dwa silniki, pamięć ustawień, pracuje cicho. Pierwsze zdjęcie przy 73 cm, ostatnie przy 104 cm. Biurko podnosi się do 123 cm, czyli około 125 cm do powierzchni blatu.",
         "marketNote": "rama E2Q na flexispot.pl",
         "details": [
           {
