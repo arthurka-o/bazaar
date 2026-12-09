@@ -143,7 +143,7 @@ window.I18N = {
         "category": "Elektronika",
         "condition": "Jak nowy",
         "description": "Humanoid na biurko od Pollen Robotics, open source. 9 serw, głowa 6-DOF, kamera szerokokątna 12 MP, 4 mikrofony, głośnik 5 W. Działa z własnego komputera przez USB-C. Sprzedaję, bo ma dużo ruchomych części i boję się go wieźć przy przeprowadzce.",
-        "marketNote": "€350 bez VAT i wysyłki, do 90 dni oczekiwania",
+        "marketNote": "bez VAT i wysyłki, do 90 dni oczekiwania",
         "details": [
           {
             "label": "Wersja",
@@ -300,7 +300,7 @@ window.I18N = {
         "category": "Dom",
         "condition": "Używany, działa",
         "description": "Prasowalnica na blat. Rozciągasz na niej wilgotną koszulę, przypinasz i po 8 do 12 minutach jest sucha i wyprasowana. Radzi sobie też ze spodniami i suszy buty.",
-        "marketNote": "sklep w UE, €165",
+        "marketNote": "sklep w UE",
         "details": [
           {
             "label": "Model",
@@ -313,7 +313,7 @@ window.I18N = {
         "category": "Mobilność",
         "condition": "Używany, jeździ",
         "description": "Składana hulajnoga 48 V, wersja X9 Max z silnikiem 550 W. Wyświetlacz cyfrowy, światła przednie i tylne, opony 10 cali, wymienny akumulator 15,6 Ah. Akumulator trzyma, jeździ się dobrze. Dobra na krótkie przejazdy do sklepu albo do metra.",
-        "marketNote": "sklep HXE, €651 za X9 Max",
+        "marketNote": "sklep HXE",
         "details": [
           {
             "label": "Model",

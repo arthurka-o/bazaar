@@ -7,6 +7,7 @@
    productUrl optional link to the product page
    marketPrice optional number; what the thing costs new or used today, shown as a reference
    marketBasis "new" | "used" | "last" | "typical" - labels marketPrice
+   marketEuro  optional number; the same market price in EUR, shown next to the zloty one
    marketNote  optional short qualifier, e.g. "used listings, 900-1100 zl"
    marketSource optional URL backing marketPrice; its domain is shown as the link text
    details  optional list of { label, value } rows */
@@ -49,7 +50,8 @@ window.ITEMS = [
     price: 1400,
     marketPrice: 1560,
     marketBasis: "new",
-    marketNote: "€350 before VAT and shipping, up to 90 days wait",
+    marketEuro: 350,
+    marketNote: "before VAT and shipping, up to 90 days wait",
     marketSource: "https://store.pollen-robotics.com/products/reachy-mini-lite-version",
     description: "Open-source desktop humanoid by Pollen Robotics. 9 servos, 6-DOF head, 12 MP wide camera, 4 mics, 5 W speaker. Runs from your own computer over USB-C. Selling it because it has a lot of moving parts and I don't want to risk it in the move.",
     photos: ["images/items/reachy-mini-1.webp"],
@@ -246,7 +248,8 @@ window.ITEMS = [
     price: 400,
     marketPrice: 730,
     marketBasis: "new",
-    marketNote: "EU store, €165",
+    marketEuro: 165,
+    marketNote: "EU store",
     marketSource: "https://scanovus.com/en-eu/products/automatic-ironing-machine",
     description: "Countertop ironing machine. Stretch a damp shirt over it, clip it in, and it dries and irons in 8 to 12 minutes. Also does trousers and dries shoes.",
     photos: ["images/items/scanovus-1.webp"],
@@ -262,7 +265,8 @@ window.ITEMS = [
     price: 900,
     marketPrice: 2860,
     marketBasis: "new",
-    marketNote: "HXE store, €651 for X9 Max",
+    marketEuro: 651,
+    marketNote: "HXE store",
     marketSource: "https://hxescooter.com/product/x9-scooter/",
     description: "Folding 48 V scooter, the X9 Max version with the 550 W motor. Digital display, front and rear lights, 10-inch tyres, swappable 15.6 Ah battery. Battery holds a charge, rides fine. Good for short trips to the shop or the metro.",
     photos: [

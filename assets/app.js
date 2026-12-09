@@ -274,11 +274,12 @@
     const label = marketLabel(item.marketBasis);
     let host = "";
     try { host = new URL(item.marketSource).hostname.replace(/^www\./, ""); } catch { host = ""; }
+    const euro = Number(item.marketEuro) > 0 ? ` <span class="detail-market-euro">(€${escapeHTML(item.marketEuro)})</span>` : "";
     const source = item.marketSource && host
       ? ` <a href="${escapeHTML(item.marketSource)}" target="_blank" rel="noopener">${escapeHTML(host)}</a>`
       : "";
     const note = item.marketNote ? `<span class="detail-market-note"> · ${escapeHTML(item.marketNote)}</span>` : "";
-    return `<p class="detail-market">${escapeHTML(label)} ${escapeHTML(money(value))}${source}${note}</p>`;
+    return `<p class="detail-market">${escapeHTML(label)} ${escapeHTML(money(value))}${euro}${source}${note}</p>`;
   }
 
   function detailHTML(item) {
