@@ -86,7 +86,30 @@ a { color: inherit; }
 
 /* ---------- masthead ---------- */
 
-.masthead { border-bottom: 1.5px solid var(--ink); }
+.masthead { position: relative; border-bottom: 1.5px solid var(--ink); }
+
+.lang-switch {
+  position: absolute;
+  top: 1rem;
+  right: clamp(1rem, 4vw, 2.5rem);
+  z-index: 6;
+  display: flex;
+  gap: .3rem;
+}
+
+.lang-switch button {
+  padding: .35rem .5rem;
+  border: 1.5px solid var(--ink);
+  background: var(--paper-raised);
+  color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  font-family: var(--mono);
+  font-size: .6rem;
+  letter-spacing: .12em;
+  cursor: pointer;
+}
+.lang-switch button:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--ink); }
+.lang-switch button[aria-pressed="true"] { background: var(--ink); color: var(--paper); box-shadow: 2px 2px 0 var(--accent); }
 
 .header-art {
   background: var(--paper-deep);
