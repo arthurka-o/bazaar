@@ -73,7 +73,7 @@ window.ITEMS = [
     marketBasis: "new",
     marketNote: "E2Q frame at flexispot.pl",
     marketSource: "https://www.flexispot.pl/biurko-z-regulacja-wysokosci-4-nogami-e2q",
-    description: "Electric standing desk on the four-leg E2Q frame with the E7Q white top. Dual motor, memory presets, quiet going up and down. Currently set up at 73 cm.",
+    description: "Electric standing desk on the four-leg E2Q frame with the E7Q white top. Dual motor, memory presets, quiet going up and down. The first photo is at 73 cm, the panel close-up reads 73.0, and the last photo is at 104 cm. The desk goes up to 123 cm, about 125 cm at the surface with the top on.",
     photos: [
       "images/items/flexispot-desk-1.webp",
       "images/items/flexispot-desk-2.webp",
@@ -82,6 +82,7 @@ window.ITEMS = [
     details: [
       { label: "Frame", value: "FlexiSpot E2Q, dual motor, four legs" },
       { label: "Top", value: "E7Q white, 160 \u00d7 80 cm" },
+      { label: "Height", value: "73\u2013123 cm, about 125 cm with the top" },
     ],
   },
   {
