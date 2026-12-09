@@ -118,10 +118,10 @@ window.I18N = {
   "items": {
     "pl": {
       "prusa-core-one": {
-        "title": "Drukarka 3D Prusa Core One, pełny zestaw",
+        "title": "Drukarka 3D Prusa Core One, pełny zestaw i dodatki",
         "category": "Narzędzia",
         "condition": "Używany, drukuje codziennie",
-        "description": "Złożona, zamknięta drukarka CoreXY, sprzedaję całość jednym zestawem, bo się przeprowadzam. W zestawie suszarka do filamentu Creality, stos PETG i PLA (część otwarta, część zafoliowana) w szczelnych pojemnikach, dodatkowa płyta stołu, zapasowa mosiężna dysza 0,25 mm, cążki i szczypce, no i pudła.",
+        "description": "Złożona, zamknięta drukarka CoreXY, sprzedaję całość jednym zestawem, bo się przeprowadzam. Do pełnego zestawu dorzucam: suszarkę do filamentu Creality, stos PETG i PLA (część otwarta, część zafoliowana) w szczelnych pojemnikach, dodatkową płytę stołu, zapasową mosiężną dyszę 0,25 mm, cążki i szczypce, no i pudła.",
         "marketNote": "zestaw złożony na prusa3d.pl",
         "details": [
           {

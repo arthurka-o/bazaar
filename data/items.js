@@ -14,7 +14,7 @@
 window.ITEMS = [
   {
     id: "prusa-core-one",
-    title: "Prusa Core One 3D printer, full kit",
+    title: "Prusa Core One 3D printer, full kit plus extras",
     category: "Tools",
     condition: "Used, printing daily",
     status: "available",
@@ -24,7 +24,7 @@ window.ITEMS = [
     marketBasis: "new",
     marketNote: "assembled kit at prusa3d.pl",
     marketSource: "https://www.prusa3d.com/pl/produkt/prusa-core-one-3",
-    description: "Assembled, enclosed CoreXY printer, sold as one lot because I'm moving. Comes with a Creality filament dehydrator, a stack of PETG and PLA (some open, some sealed) in airtight containers, an extra bed plate, a spare 0.25 mm brass nozzle, side cutters and needle-nose pliers, and the boxes.",
+    description: "Assembled, enclosed CoreXY printer, sold as one lot because I'm moving. On top of the full kit: a Creality filament dehydrator, a stack of PETG and PLA (some open, some sealed) in airtight containers, an extra bed plate, a spare 0.25 mm brass nozzle, side cutters and needle-nose pliers, and the boxes.",
     photos: [
       "images/items/prusa-core-one-1.webp",
       "images/items/prusa-core-one-2.webp",
