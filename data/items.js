@@ -88,7 +88,7 @@ window.ITEMS = [
     id: "ergohuman-chair",
     title: "Ergohuman 2 Luxury office chair",
     category: "Furniture",
-    condition: "Used, good",
+    condition: "Used, tilt cable snapped",
     status: "available",
     productUrl: "https://grospol.pl/pl/products/9_ergohuman/214_ergohuman_2_luxury.html",
     price: 1800,
@@ -96,12 +96,15 @@ window.ITEMS = [
     marketBasis: "new",
     marketNote: "at decofire.pl",
     marketSource: "https://decofire.pl/grospol-fotel-biurowy-ergohuman-2-luxury-gs-black",
-    description: "Ergohuman 2 Luxury in grey mesh with light leather armrests. Headrest, adjustable lumbar, tilt and height. Heavy and well built, needs two people to carry.",
+    description: "Ergohuman 2 Luxury in grey mesh with light leather armrests. Headrest, adjustable lumbar, tilt and height. Not in perfect shape: the cable that releases the back tilt from the flap under the seat has snapped. The tilt still works through the button in the left armrest that locks and releases it, just not as smoothly as it should. The cable is a cheap part on AliExpress and I meant to take the chair apart and swap it, but there is no time before the move. It is still very comfortable and I recommend it to anyone. Heavy and well built, needs two people to carry.",
     photos: [
       "images/items/ergohuman-chair-1.webp",
       "images/items/ergohuman-chair-2.webp",
     ],
-    details: [{ label: "Model", value: "Ergohuman 2 Luxury" }],
+    details: [
+      { label: "Model", value: "Ergohuman 2 Luxury" },
+      { label: "Tilt", value: "works from the armrest, release cable snapped" },
+    ],
   },
   {
     id: "samsung-cj79",
