@@ -91,7 +91,7 @@ window.ITEMS = [
     condition: "Used, tilt cable snapped",
     status: "available",
     productUrl: "https://grospol.pl/pl/products/9_ergohuman/214_ergohuman_2_luxury.html",
-    price: 1800,
+    price: 1500,
     marketPrice: 3650,
     marketBasis: "new",
     marketNote: "at decofire.pl",
