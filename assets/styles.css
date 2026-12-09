@@ -374,7 +374,8 @@ a { color: inherit; }
   box-shadow: 2px 2px 0 var(--ink);
   font-family: var(--mono);
   font-weight: 700;
-  font-size: .7rem;
+  font-size: 1.4rem;
+  line-height: 1.05;
   transform: rotate(2.5deg);
 }
 
@@ -607,7 +608,7 @@ a { color: inherit; }
   padding-bottom: 1rem;
   border-bottom: 1.5px solid var(--ink);
 }
-.detail-price { font-family: var(--mono); font-weight: 700; font-size: 1.2rem; }
+.detail-price { font-family: var(--mono); font-weight: 700; font-size: 2.4rem; line-height: 1; }
 .detail-cond {
   padding: .15rem .4rem;
   border: 1px solid var(--ink);
