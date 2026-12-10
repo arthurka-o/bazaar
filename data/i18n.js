@@ -387,6 +387,90 @@ window.I18N = {
         "marketNote": "średnia półka, 4–5 l",
         "details": []
       },
+      "xiaomi-scale": {
+        "title": "Waga łazienkowa Xiaomi",
+        "category": "Dom",
+        "condition": "Używana, działa",
+        "description": "Inteligentna waga łazienkowa Xiaomi ze szklaną tarczą, około 30 cm na kwadrat, taka, która wysyła wagę do telefonu przez Bluetooth i trzyma historię pomiarów w aplikacji Xiaomi razem ze składem ciała. Nie jestem pewien, jaki to model - naklejka pod spodem się zetrzeła - więc wolę powiedzieć wprost, niż zgadywać nazwę. Waży dokładnie i łączy się bez problemu, po prostu nie przyda się w nowym mieszkaniu. Cztery nóżki i klapka na baterie są na miejscu.",
+        "marketNote": "30–60 zł na OLX",
+        "details": [
+          {
+            "label": "Wymiary",
+            "value": "ok. 30 × 30 cm, szkło"
+          },
+          {
+            "label": "Łączenie",
+            "value": "Bluetooth, aplikacja Xiaomi"
+          },
+          {
+            "label": "Waży do",
+            "value": "150 kg"
+          }
+        ]
+      },
+      "clothes-drying-rack": {
+        "title": "Składana suszarka do ubrań",
+        "category": "Dom",
+        "condition": "Używana, w dobrym stanie",
+        "description": "Składana suszarka do ubrań, metalowa rama z poprzeczkami do wieszania. Rozkładasz ją w pokoju, suszysz na niej pranie, potem składasz na płasko i stawiasz w rogu albo chowasz za drzwi. Rama jest prosta, bez rdzy, zawiasy działają. Nie ma na niej żadnej metki, więc nie powiem ci ani marki, ani dokładnego rozmiaru, ale wytrzymuje niezłą porcję mokrego prania, nie ugina się.",
+        "marketNote": "35–70 zł za używane",
+        "details": [
+          {
+            "label": "Typ",
+            "value": "składana, metalowa rama"
+          },
+          {
+            "label": "Marka",
+            "value": "bez metki"
+          },
+          {
+            "label": "Po złożeniu",
+            "value": "płasko, na szerokość poprzeczek"
+          }
+        ]
+      },
+      "electrolux-kettle": {
+        "title": "Czajnik elektryczny Electrolux",
+        "category": "Kuchnia",
+        "condition": "Używany, sprawny",
+        "description": "Czajnik elektryczny Electrolux, stalowa obudowa. Bezprzewodowy, więc podnosisz go z podstawki i nalewasz, nie ciągnąc kabla po blacie. Gotuje i sam się wyłącza, kiedy woda jest gotowa, a poziom wody widać w okienku z boku. Naklejka z numerem modelu zrobiła się nieczytelna od lat przecierania, więc nie powiem ci dokładnego modelu ani pojemności - to jeden ze standardowych rozmiarów. Działa poprawnie, nie cieknie, utrzymuję go w czystości.",
+        "marketNote": "35–150 zł na OLX",
+        "details": [
+          {
+            "label": "Producent",
+            "value": "Electrolux"
+          },
+          {
+            "label": "Model",
+            "value": "naklejka ztrzarta, brak numeru"
+          },
+          {
+            "label": "Podstawka",
+            "value": "bezprzewodowa, zostaje na blacie"
+          }
+        ]
+      },
+      "ikea-filter-fornuftig": {
+        "title": "Filtr cząstek IKEA FÖRNUFTIG",
+        "category": "Dom",
+        "condition": "Nowy, nieużyty",
+        "description": "Oryginalny filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG - biała włóknina, która łapie kurz, pyłki i dym papierosowy. Nie da się go umyć - robi się szary i wtedy wyrzucasz go, wkładając nowy. Ten jest nieużyty - kupiłem zapas, a mieszkanie było już puste, kiedy w końcu miałem go zamontować. 25 na 39 cm, wpada prosto do FÖRNUFTIG.",
+        "marketNote": "pojedynczy filtr w ikea.pl",
+        "details": [
+          {
+            "label": "Pasuje do",
+            "value": "oczyszczacz powietrza IKEA FÖRNUFTIG"
+          },
+          {
+            "label": "Wymiary",
+            "value": "25 × 39 cm"
+          },
+          {
+            "label": "Użycie",
+            "value": "tylko do wymiany, nie da się umyć"
+          }
+        ]
+      },
       "stepper": {
         "title": "Stepper",
         "category": "Fitness",
