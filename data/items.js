@@ -149,7 +149,7 @@ window.ITEMS = [
     marketBasis: "used",
     marketNote: "outlet unit at Neonet, 1035 zł",
     marketSource: "https://www.neonet.pl/p/1558765-monitor-hp-outlet-omen-x-27-gaming-1440p-240hz-omen-blast.html",
-    description: "27-inch QHD gaming monitor at 240 Hz, TN panel, 1 ms. Shown here on solid red, blue and in-game. Fast and clean, the stand is a bit chunky. The Xiaomi Mi Computer Monitor Light Bar clipped on top of it is included.",
+    description: "27-inch QHD gaming monitor at 240 Hz, TN panel, 1 ms. Shown here on solid red, blue and in-game. Fast and clean, the stand is a bit chunky. The Xiaomi Mi Computer Monitor Light Bar clipped on top of it is included, with its wireless remote and the rechargeable batteries I put in it.",
     photos: [
       "images/items/hp-omen-x27-3.webp",
       "images/items/hp-omen-x27-1.webp",
@@ -158,7 +158,8 @@ window.ITEMS = [
     details: [
       { label: "Model", value: "OMEN X 27 (6FN07AA)" },
       { label: "Panel", value: "27\u2033 2560 \u00d7 1440, 240 Hz, TN, 1 ms" },
-      { label: "Also included", value: "Xiaomi Mi Computer Monitor Light Bar" },
+      { label: "Also included", value: "Xiaomi Mi Computer Monitor Light Bar with its wireless remote" },
+      { label: "Batteries", value: "rechargeable, included" },
     ],
   },
   {

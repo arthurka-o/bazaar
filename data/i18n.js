@@ -226,7 +226,7 @@ window.I18N = {
         "title": "Monitor gamingowy HP OMEN X 27 z lampką Xiaomi",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampa Xiaomi Mi Computer Monitor Light Bar, zamontowana na górze ekranu.",
+        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampa Xiaomi Mi Computer Monitor Light Bar z pilotem bezprzewodowym i ładowalnymi bateriami, zamontowana na górze ekranu.",
         "marketNote": "sztuka z outletu w Neonet, 1035 zł",
         "details": [
           {
@@ -239,7 +239,11 @@ window.I18N = {
           },
           {
             "label": "W zestawie",
-            "value": "Xiaomi Mi Computer Monitor Light Bar"
+            "value": "Xiaomi Mi Computer Monitor Light Bar z pilotem bezprzewodowym"
+          },
+          {
+            "label": "Baterie",
+            "value": "ładowalne, w zestawie"
           }
         ]
       },
