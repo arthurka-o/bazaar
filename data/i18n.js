@@ -499,11 +499,11 @@ window.I18N = {
         ]
       },
       "pinecil": {
-        "title": "Inteligentna mini lutownica PINE64 Pinecil",
+        "title": "Inteligentna mini lutownica PINE64 Pinecil BB2",
         "category": "Narzędzia",
         "condition": "Używana, w dobrym stanie",
-        "description": "Inteligentna mini lutownica od Pine64 - Pinecil. Mała lutownica, którą podłączasz do dowolnej ładowarki USB-C albo powerbanku, więc nie ma przewodu z sieci. Na obudowie jest mały ekran i dwa przyciski - ustawiasz temperaturę i lutownica ją trzyma. Rozgrzewa się w kilka sekund. Stożkowy grot odkręca się jedną śrubką, a na zdjęciu obok leży zapasowy grot. Jest z oryginalnym pudełkiem.",
-        "marketNote": "nowe u botland.com.pl, 179,90 zł",
+        "description": "Inteligentna mini lutownica od Pine64 - Pinecil BB2, wersja sprzed V2, którą dziś spotkasz w sklepach. Mała lutownica, którą podłączasz do dowolnej ładowarki USB-C albo powerbanku, więc nie ma przewodu z sieci. Na obudowie jest mały ekran i dwa przyciski - ustawiasz temperaturę i lutownica ją trzyma. Rozgrzewa się w kilka sekund. Stożkowy grot odkręca się jedną śrubką, a na zdjęciu obok leży zapasowy grot. Jest z oryginalnym pudełkiem.",
+        "marketNote": "nowa u amazon.pl, 310,89 zł",
         "details": [
           {
             "label": "Producent",
@@ -511,7 +511,7 @@ window.I18N = {
           },
           {
             "label": "Model",
-            "value": "Pinecil"
+            "value": "Pinecil BB2"
           },
           {
             "label": "Zasilanie",
