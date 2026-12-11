@@ -12,7 +12,7 @@ window.SELLER = {
     email: "buy@arthurka.eu",              // plain address
   },
   ticker: [
-    "Prices are final",
+    "Prices are negotiable",
     "Pickup in Warsaw",
     "Cash / BLIK / Revolut",
   ],

@@ -3,24 +3,23 @@ window.I18N = {
   "default": "en",
   "ui": {
     "en": {
-      "siteTitle": "I got banned on OLX - moving sale in Warsaw",
+      "siteTitle": "Moving sale in Warsaw",
       "itemTitle": "{item} - {site}",
-      "metaDescription": "I got banned on OLX, so I made this site to sell my stuff before moving. 3D printer, standing desk, monitors, robot, scooter and more. Pickup in Warsaw.",
+      "metaDescription": "A moving sale in Warsaw: 3D printer, standing desk, monitors, robot, scooter and more. Pickup in Warsaw, prices are negotiable.",
       "ogTitle": "Garage sale in Warsaw",
-      "ogDescription": "Pickup in Warsaw, prices are final.",
+      "ogDescription": "Pickup in Warsaw, prices are negotiable.",
       "skip": "Skip to the goods",
-      "heroTitle": "<span class=\"line\">I got banned</span><span class=\"line\">on <em>OLX</em><span class=\"accent\">.</span><span class=\"hero-why\"><button type=\"button\" class=\"hero-why-btn\" aria-describedby=\"hero-why-tip\">why?</button><span class=\"hero-why-tip\" id=\"hero-why-tip\" role=\"tooltip\">One racist, schizophrenic Pole reported my OLX account because I didn't want to send the Reachy Mini Lite as a parcel. He thought I was a scammer.</span></span></span>",
-      "heroNote": "So I created this website to sell my stuff before moving.",
-      "heroFine": "Pickup in Warsaw · cash, BLIK or Revolut · prices are final",
-      "stampLabel": "All this stuff goes in the bin in",
-      "stampAria": "Time until moving day",
+      "heroTitle": "<span class=\"line\">Moving sale</span><span class=\"line\">in <em>Warsaw</em><span class=\"accent\">.</span></span>",
+      "heroFine": "Pickup in Warsaw · cash, BLIK or Revolut · prices are negotiable",
+      "stampLabel": "Ends in",
+      "stampAria": "Time left in the sale",
       "days": "{n} days",
       "oneDay": "1 day",
       "today": "today",
       "moved": "moved",
       "saleClosed": "Sale closed",
       "ticker": [
-        "Prices are final",
+        "Prices are negotiable",
         "Pickup in Warsaw",
         "Cash / BLIK / Revolut"
       ],
@@ -34,6 +33,7 @@ window.I18N = {
       "misc": "Misc",
       "priceOnRequest": "Price on request",
       "free": "Free",
+      "wasPrice": "the price we first asked",
       "itemNo": "No. {n}",
       "productPage": "Product page",
       "emailCta": "Email about this",
@@ -59,24 +59,23 @@ window.I18N = {
       "langLabel": "Language"
     },
     "pl": {
-      "siteTitle": "Dostałem bana na OLX - sprzedaję rzeczy przed przeprowadzką",
+      "siteTitle": "Garażówka w Warszawie",
       "itemTitle": "{item} - {site}",
-      "metaDescription": "Dostałem bana na OLX, więc zrobiłem tę stronę, żeby sprzedać rzeczy przed przeprowadzką. Drukarka 3D, biurko, monitory, robot, hulajnoga i więcej. Odbiór w Warszawie.",
+      "metaDescription": "Garażówka w Warszawie: drukarka 3D, biurko, monitory, robot, hulajnoga i więcej. Odbiór w Warszawie, ceny do negocjacji.",
       "ogTitle": "Garażówka w Warszawie",
-      "ogDescription": "Odbiór w Warszawie, ceny są ostateczne.",
+      "ogDescription": "Odbiór w Warszawie, ceny do negocjacji.",
       "skip": "Przejdź do rzeczy",
-      "heroTitle": "<span class=\"line\">Dostałem bana</span><span class=\"line\">na <em>OLX</em><span class=\"accent\">.</span><span class=\"hero-why\"><button type=\"button\" class=\"hero-why-btn\" aria-describedby=\"hero-why-tip\">why?</button><span class=\"hero-why-tip\" id=\"hero-why-tip\" role=\"tooltip\">Jeden rasistowski schizofrenik zgłosił moje konto na OLX, bo nie chciałem wysłać Reachy Mini Lite paczką. Uznał, że jestem oszustem.</span></span></span>",
-      "heroNote": "Więc zrobiłem tę stronę, żeby sprzedać swoje rzeczy przed przeprowadzką.",
-      "heroFine": "Odbiór w Warszawie · gotówka, BLIK lub Revolut · ceny są ostateczne",
-      "stampLabel": "Wszystko stąd trafi do śmieci za",
-      "stampAria": "Czas do przeprowadzki",
+      "heroTitle": "<span class=\"line\">Garażówka</span><span class=\"line\">w <em>Warszawie</em><span class=\"accent\">.</span></span>",
+      "heroFine": "Odbiór w Warszawie · gotówka, BLIK lub Revolut · ceny do negocjacji",
+      "stampLabel": "Kończy się za",
+      "stampAria": "Ile zostało do końca sprzedaży",
       "days": "{n} dni",
       "oneDay": "1 dzień",
       "today": "dziś",
       "moved": "po przeprowadzce",
       "saleClosed": "Sprzedaż zakończona",
       "ticker": [
-        "Ceny są ostateczne",
+        "Ceny do negocjacji",
         "Odbiór w Warszawie",
         "Gotówka / BLIK / Revolut"
       ],
@@ -90,6 +89,7 @@ window.I18N = {
       "misc": "Różne",
       "priceOnRequest": "Cena do ustalenia",
       "free": "Gratis",
+      "wasPrice": "cena, od której zaczynaliśmy",
       "itemNo": "Nr {n}",
       "productPage": "Strona produktu",
       "emailCta": "Napisz maila",
@@ -380,20 +380,167 @@ window.I18N = {
         ]
       },
       "airfryer": {
-        "title": "Frytownica beztłuszczowa",
+        "title": "Air fryer",
         "category": "Kuchnia",
         "condition": "Używany, sprawny",
-        "description": "Frytkownica beztłuszczowa na blat. Gotuje gorącym powietrzem zamiast oleju. Wciąż zapakowana po przeprowadzce.",
+        "description": "Air fryer na blat. Gotuje gorącym powietrzem zamiast oleju. Wciąż w pudełku po przeprowadzce.",
         "marketNote": "średnia półka, 4–5 l",
         "details": []
+      },
+      "xiaomi-scale": {
+        "title": "Waga łazienkowa Xiaomi",
+        "category": "Dom",
+        "condition": "Używana, działa",
+        "description": "Inteligentna waga łazienkowa Xiaomi ze szklaną tarczą, około 30 cm na kwadrat, taka, która wysyła wagę do telefonu przez Bluetooth i trzyma historię pomiarów w aplikacji Xiaomi razem ze składem ciała. Nie jestem pewien, jaki to model - naklejka pod spodem się zetrzeła - więc wolę powiedzieć wprost, niż zgadywać nazwę. Waży dokładnie i łączy się bez problemu, po prostu nie przyda się w nowym mieszkaniu. Cztery nóżki i klapka na baterie są na miejscu.",
+        "marketNote": "30–60 zł na OLX",
+        "details": [
+          {
+            "label": "Wymiary",
+            "value": "ok. 30 × 30 cm, szkło"
+          },
+          {
+            "label": "Łączenie",
+            "value": "Bluetooth, aplikacja Xiaomi"
+          },
+          {
+            "label": "Waży do",
+            "value": "150 kg"
+          }
+        ]
+      },
+      "clothes-drying-rack": {
+        "title": "Składana suszarka do ubrań",
+        "category": "Dom",
+        "condition": "Używana, w dobrym stanie",
+        "description": "Składana suszarka do ubrań, metalowa rama z poprzeczkami do wieszania. Rozkładasz ją w pokoju, suszysz na niej pranie, potem składasz na płasko i stawiasz w rogu albo chowasz za drzwi. Rama jest prosta, bez rdzy, zawiasy działają. Nie ma na niej żadnej metki, więc nie powiem ci ani marki, ani dokładnego rozmiaru, ale wytrzymuje niezłą porcję mokrego prania, nie ugina się.",
+        "marketNote": "35–70 zł za używane",
+        "details": [
+          {
+            "label": "Typ",
+            "value": "składana, metalowa rama"
+          },
+          {
+            "label": "Marka",
+            "value": "bez metki"
+          },
+          {
+            "label": "Po złożeniu",
+            "value": "płasko, na szerokość poprzeczek"
+          }
+        ]
+      },
+      "electrolux-kettle": {
+        "title": "Czajnik elektryczny Electrolux",
+        "category": "Kuchnia",
+        "condition": "Używany, sprawny",
+        "description": "Czajnik elektryczny Electrolux, stalowa obudowa. Bezprzewodowy, więc podnosisz go z podstawki i nalewasz, nie ciągnąc kabla po blacie. Gotuje i sam się wyłącza, kiedy woda jest gotowa, a poziom wody widać w okienku z boku. Naklejka z numerem modelu zrobiła się nieczytelna od lat przecierania, więc nie powiem ci dokładnego modelu ani pojemności - to jeden ze standardowych rozmiarów. Działa poprawnie, nie cieknie, utrzymuję go w czystości.",
+        "marketNote": "35–150 zł na OLX",
+        "details": [
+          {
+            "label": "Producent",
+            "value": "Electrolux"
+          },
+          {
+            "label": "Model",
+            "value": "naklejka ztrzarta, brak numeru"
+          },
+          {
+            "label": "Podstawka",
+            "value": "bezprzewodowa, zostaje na blacie"
+          }
+        ]
+      },
+      "ikea-filter-fornuftig": {
+        "title": "Filtr cząstek IKEA FÖRNUFTIG",
+        "category": "Dom",
+        "condition": "Nowy, nieużyty",
+        "description": "Oryginalny filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG - biała plisowana wkładka w czarnej ramce z pianki, która łapie kurz, pyłki i dym papierosowy. Nie da się go umyć - robi się szary i wtedy wyrzucasz go, wkładając nowy. Ten jest nieużyty - kupiłem zapas, a mieszkanie było już puste, kiedy w końcu miałem go zamontować. 25 na 39 cm, wpada prosto do FÖRNUFTIG.",
+        "marketNote": "pojedynczy filtr w ikea.pl",
+        "details": [
+          {
+            "label": "Pasuje do",
+            "value": "oczyszczacz powietrza IKEA FÖRNUFTIG"
+          },
+          {
+            "label": "Wymiary",
+            "value": "25 × 39 cm"
+          },
+          {
+            "label": "Użycie",
+            "value": "tylko do wymiany, nie da się umyć"
+          }
+        ]
+      },
+      "ifixit-project-tray": {
+        "title": "Mata magnetyczna iFixit FixMat z narzędziami",
+        "category": "Narzędzia",
+        "condition": "Używana, w dobrym stanie",
+        "description": "Mata magnetyczna iFixit ESD - niebieska mata do rysowania w czarnej ramce, na której rozbierasz telefon, żeby śrubki nie rozjeżdżały się po stole. Mata jest antystatyczna, można na niej pisać markerem i przetrzeć. Na zdjęciu jest wyjęta z pudełka, leży na tym pudełku. Na macie leżą jeszcze szpikulec magnetyczny, pęsetka i mała szczoteczka - one idą w pakiecie. Drobne elementy telefonu na zdjęciu pochodzą z naprawy, to nie jest część tej oferty.",
+        "marketNote": "nowa u botland.com.pl, 152,50 zł",
+        "details": [
+          {
+            "label": "Producent",
+            "value": "iFixit"
+          },
+          {
+            "label": "Model",
+            "value": "FixMat"
+          },
+          {
+            "label": "Powierzchnia",
+            "value": "do pisania, da się przetrzeć"
+          },
+          {
+            "label": "W komplecie",
+            "value": "szpikulec, pęsetka, szczoteczka"
+          }
+        ]
+      },
+      "pinecil": {
+        "title": "Inteligentna mini lutownica PINE64 Pinecil BB2",
+        "category": "Narzędzia",
+        "condition": "Używana, w dobrym stanie",
+        "description": "Inteligentna mini lutownica od Pine64 - Pinecil BB2, wersja sprzed V2, którą dziś spotkasz w sklepach. Mała lutownica, którą podłączasz do dowolnej ładowarki USB-C albo powerbanku, więc nie ma przewodu z sieci. Na obudowie jest mały ekran i dwa przyciski - ustawiasz temperaturę i lutownica ją trzyma. Rozgrzewa się w kilka sekund. Stożkowy grot odkręca się jedną śrubką, a na zdjęciu obok leży zapasowy grot. Jest z oryginalnym pudełkiem.",
+        "marketNote": "nowa u amazon.pl, 310,89 zł",
+        "details": [
+          {
+            "label": "Producent",
+            "value": "PINE64"
+          },
+          {
+            "label": "Model",
+            "value": "Pinecil BB2"
+          },
+          {
+            "label": "Zasilanie",
+            "value": "USB-C"
+          },
+          {
+            "label": "Grot",
+            "value": "stożkowy, na jedną śrubkę"
+          }
+        ]
       },
       "stepper": {
         "title": "Stepper",
         "category": "Fitness",
         "condition": "Używany",
-        "description": "Naciskasz piętami i chodzisz w miejscu. Pod biurko albo do domowej siłowni, składa się na płasko i wchodzi pod łóżko.",
+        "description": "Składany mini stepper - pedały składają się płasko do ramy, więc stawia się go na boku w rogu. GyMex, niebieska metalowa rama, czarne pedały z wypustkami antypoślizgowymi i mały wyświetlacz na rączce. Naciskasz piętami i chodzisz w miejscu. Dobre do domowej siłowni albo pod biurko.",
         "marketNote": "podstawowy mini stepper",
-        "details": []
+        "details": [
+          {
+            "label": "Marka",
+            "value": "GyMex"
+          },
+          {
+            "label": "Wyświetlacz",
+            "value": "mały ekran na rączce"
+          },
+          {
+            "label": "Składanie",
+            "value": "pedały składają się na płasko"
+          }
+        ]
       }
     }
   }
