@@ -112,7 +112,7 @@ window.ITEMS = [
   },
   {
     id: "samsung-cj79",
-    title: "Samsung CJ79 34\u2033 ultrawide monitor",
+    title: "Samsung CJ79 34″ ultrawide monitor with FunLight lamp",
     category: "Electronics",
     condition: "Used, no dead pixels",
     status: "available",
@@ -122,7 +122,7 @@ window.ITEMS = [
     marketPrice: 1200,
     marketBasis: "used",
     marketNote: "850–1 400 zł range",
-    description: "34-inch curved ultrawide, 3440 \u00d7 1440 at 100 Hz, VA panel. Shown here on solid red, blue and a game — panel is clean. Thunderbolt 3, HDMI and DisplayPort. Comes with the stand.",
+    description: "34-inch curved ultrawide, 3440 × 1440 at 100 Hz, VA panel. Shown here on solid red, blue and a game — panel is clean. Thunderbolt 3, HDMI and DisplayPort. Comes with the stand and the FunLight screen lamp clipped on top of it.",
     photos: [
       "images/items/samsung-cj79-3.webp",
       "images/items/samsung-cj79-4.webp",
@@ -133,11 +133,12 @@ window.ITEMS = [
       { label: "Model", value: "CJ79 (LC34J791)" },
       { label: "Panel", value: "34\u2033 3440 \u00d7 1440, 100 Hz, VA, 1500R" },
       { label: "Ports", value: "Thunderbolt 3, HDMI, DisplayPort" },
+      { label: "Also included", value: "FunLight screen lamp" },
     ],
   },
   {
     id: "hp-omen-x27",
-    title: "HP OMEN X 27 gaming monitor",
+    title: "HP OMEN X 27 gaming monitor with Xiaomi screen lamp",
     category: "Electronics",
     condition: "Used, no dead pixels",
     status: "available",
@@ -148,7 +149,7 @@ window.ITEMS = [
     marketBasis: "used",
     marketNote: "outlet unit at Neonet, 1035 zł",
     marketSource: "https://www.neonet.pl/p/1558765-monitor-hp-outlet-omen-x-27-gaming-1440p-240hz-omen-blast.html",
-    description: "27-inch QHD gaming monitor at 240 Hz, TN panel, 1 ms. Shown here on solid red, blue and in-game. Fast and clean, the stand is a bit chunky.",
+    description: "27-inch QHD gaming monitor at 240 Hz, TN panel, 1 ms. Shown here on solid red, blue and in-game. Fast and clean, the stand is a bit chunky. The Xiaomi screen lamp clipped on top of it is included.",
     photos: [
       "images/items/hp-omen-x27-3.webp",
       "images/items/hp-omen-x27-1.webp",
@@ -157,6 +158,7 @@ window.ITEMS = [
     details: [
       { label: "Model", value: "OMEN X 27 (6FN07AA)" },
       { label: "Panel", value: "27\u2033 2560 \u00d7 1440, 240 Hz, TN, 1 ms" },
+      { label: "Also included", value: "Xiaomi screen lamp" },
     ],
   },
   {
@@ -280,7 +282,7 @@ window.ITEMS = [
     marketEuro: 651,
     marketNote: "HXE store",
     marketSource: "https://hxescooter.com/product/x9-scooter/",
-    description: "Folding 48 V scooter, the X9 Max version with the 550 W motor. Digital display, front and rear lights, 10-inch tyres, swappable 15.6 Ah battery. Battery holds a charge, rides fine. Good for short trips to the shop or the metro.",
+    description: "Folding 48 V scooter, the X9 Max version with the 550 W motor. Digital display, front and rear lights, 10-inch tyres, swappable 15.6 Ah battery. Battery holds a charge, rides fine. It needs a bit of maintenance - the brake pads are worn, so the brakes are not as strong as they should be. Even so it is very usable and I ride it every day. Good for short trips to the shop or the metro.",
     photos: [
       "images/items/electric-scooter-1.webp",
       "images/items/electric-scooter-2.webp",
@@ -304,9 +306,13 @@ window.ITEMS = [
     marketPrice: 250,
     marketBasis: "used",
     marketNote: "150–400 zł range",
-    description: "Robot vacuum and mop from the Xiaomi ecosystem. Maps several floors, editable maps, virtual boundaries, three water levels. Bin, brushes and dock included.",
+    description: "Robot vacuum and mop from the Xiaomi ecosystem. Maps several floors, editable maps, virtual boundaries, three water levels. The wet mode is not reliable, but the dry one is good for taking up dust. Bin, brushes and dock included, plus spare consumables: extra brushes, filters and mop pads.",
     photos: [],
-    details: [{ label: "Functions", value: "Vacuum, mop, dry" }],
+    details: [
+      { label: "Functions", value: "Vacuum, mop, dry" },
+      { label: "Mopping", value: "wet mode unreliable, dry mode good for dust" },
+      { label: "Spare parts", value: "brushes, filters, mop pads" },
+    ],
   },
   {
     id: "edifier-speakers",
@@ -356,7 +362,7 @@ window.ITEMS = [
     id: "airfryer",
     title: "Air fryer",
     category: "Kitchen",
-    condition: "Used, working",
+    condition: "Used, works, some wear",
     status: "available",
     price: 50,
     wasPrice: 100,
@@ -364,7 +370,7 @@ window.ITEMS = [
     marketBasis: "typical",
     marketNote: "mid-range 4–5 l",
     marketSource: "https://www.mediaexpert.pl/agd-male/do-kuchni/frytownice/air-fryer-tefal-ey505d15-inox",
-    description: "Countertop airfryer. Cooks with hot air instead of oil. Still boxed from the move.",
+    description: "Countertop air fryer. Cooks with hot air instead of oil. It is not in the best condition and it is no longer in its box, but I still cook in it every day.",
     photos: [],
   },
   {
@@ -421,13 +427,9 @@ window.ITEMS = [
     marketBasis: "used",
     marketNote: "35\u201370 z\u0142 for used ones",
     marketSource: "https://allegrolokalnie.pl/oferty/q/suszarka%20na%20pranie",
-    description: "Folding drying rack for clothes, metal frame with bars for hanging things. You unfold it in the room, dry the washing on it, then fold it flat and it stands in the corner or hides behind the door. The frame is straight, no rust, the hinges work. There is no label on it, so I cannot tell you the brand or the exact size, but it takes a good load of wet washing without bending.",
+    description: "It is a folding drying rack.",
     photos: [],
-    details: [
-      { label: "Type", value: "folding, metal frame" },
-      { label: "Brand", value: "no label on it" },
-      { label: "Folds", value: "flat, to the width of the bars" },
-    ],
+    details: [],
   },
   {
     id: "electrolux-kettle",
@@ -463,14 +465,13 @@ window.ITEMS = [
     marketNote: "single filter at ikea.pl",
     marketSource: "https://www.ikea.com/pl/pl/p/foernuftig-filtr-do-usuwania-czasteczek-10461944/",
     productUrl: "https://www.ikea.com/pl/pl/p/foernuftig-filtr-do-usuwania-czasteczek-10461944/",
-    description: "Genuine IKEA particle filter for the FÖRNUFTIG air purifier - the white pleated sheet in a black foam frame that catches dust, pollen and cigarette smoke. It cannot be washed - when it turns grey you throw it away and fit a new one. This one is unused: I bought a spare and the flat was already empty by the time I came to fit it. 25 by 39 cm, it drops straight into the FÖRNUFTIG.",
+    description: "Unused IKEA particle filter for the FÖRNUFTIG air purifier.",
     photos: [
       "images/items/ikea-filter-fornuftig-1.webp",
     ],
     details: [
       { label: "Fits", value: "IKEA FÖRNUFTIG air purifier" },
       { label: "Size", value: "25 \u00d7 39 cm" },
-      { label: "Use", value: "replace only, cannot be washed" },
     ],
   },
   {
@@ -487,14 +488,13 @@ window.ITEMS = [
     marketNote: "new one at botland.com.pl, 152,50 zł",
     marketSource: "https://botland.com.pl/pozostale-narzedzia/25850-ifixit-fixmat-magnetyczna-mata-serwisowa-z-tablica-suchoscieralna-if145-491-1-0856235006818.html",
     productUrl: "https://botland.com.pl/pozostale-narzedzia/25850-ifixit-fixmat-magnetyczna-mata-serwisowa-z-tablica-suchoscieralna-if145-491-1-0856235006818.html",
-    description: "iFixit ESD magnetic project tray - the blue dry-erase mat in its frame, the thing you take a phone apart on so the screws do not walk across the table. The mat is antistatic, you can write on it with a marker and wipe it clean. In the photo it is out of its box, lying on the box. On the mat are a magnetic spudger, a pair of tweezers and a small brush - those come with it. The small phone parts in the picture are from a repair, they are not part of this.",
+    description: "iFixit FixMat magnetic project tray. Comes with a spudger, tweezers and a brush.",
     photos: [
       "images/items/ifixit-tray-1.webp",
     ],
     details: [
       { label: "Maker", value: "iFixit" },
       { label: "Model", value: "FixMat" },
-      { label: "Surface", value: "dry-erase, writable" },
       { label: "With", value: "spudger, tweezers, brush" },
     ],
   },

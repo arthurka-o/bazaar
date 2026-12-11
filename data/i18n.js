@@ -198,10 +198,10 @@ window.I18N = {
         ]
       },
       "samsung-cj79": {
-        "title": "Monitor ultrawide Samsung CJ79 34″",
+        "title": "Monitor ultrawide Samsung CJ79 34″ z lampką FunLight",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolity czerwony, niebieski i gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka.",
+        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolity czerwony, niebieski i gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka i lampka na monitor FunLight, zamontowana na górze ekranu.",
         "marketNote": "widełki 850–1400 zł",
         "details": [
           {
@@ -215,14 +215,18 @@ window.I18N = {
           {
             "label": "Porty",
             "value": "Thunderbolt 3, HDMI, DisplayPort"
+          },
+          {
+            "label": "W zestawie",
+            "value": "lampka na monitor FunLight"
           }
         ]
       },
       "hp-omen-x27": {
-        "title": "Monitor gamingowy HP OMEN X 27",
+        "title": "Monitor gamingowy HP OMEN X 27 z lampką Xiaomi",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna.",
+        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampka na monitor Xiaomi, zamontowana na górze ekranu.",
         "marketNote": "sztuka z outletu w Neonet, 1035 zł",
         "details": [
           {
@@ -232,6 +236,10 @@ window.I18N = {
           {
             "label": "Matryca",
             "value": "27″ 2560 × 1440, 240 Hz, TN, 1 ms"
+          },
+          {
+            "label": "W zestawie",
+            "value": "lampka na monitor Xiaomi"
           }
         ]
       },
@@ -320,7 +328,7 @@ window.I18N = {
         "title": "Hulajnoga elektryczna HX X9 Max",
         "category": "Mobilność",
         "condition": "Używany, jeździ",
-        "description": "Składana hulajnoga 48 V, wersja X9 Max z silnikiem 550 W. Wyświetlacz cyfrowy, światła przednie i tylne, opony 10 cali, wymienny akumulator 15,6 Ah. Akumulator trzyma, jeździ się dobrze. Dobra na krótkie przejazdy do sklepu albo do metra.",
+        "description": "Składana hulajnoga 48 V, wersja X9 Max z silnikiem 550 W. Wyświetlacz cyfrowy, światła przednie i tylne, opony 10 cali, wymienny akumulator 15,6 Ah. Akumulator trzyma, jeździ się dobrze. Wymaga trochę serwisu - klocki hamulcowe są zużyte, więc hamulce nie są tak mocne, jak powinny być. Mimo to jest w porządku, jeźdże na niej codziennie. Dobra na krótkie przejazdy do sklepu albo do metra.",
         "marketNote": "sklep HXE",
         "details": [
           {
@@ -345,12 +353,20 @@ window.I18N = {
         "title": "Robot sprzątający Viomi V3",
         "category": "Dom",
         "condition": "Używany, sprawny",
-        "description": "Robot odkurzająco-mopujący z ekosystemu Xiaomi. Mapuje kilka pięter, edytowalne mapy, wirtualne granice, trzy poziomy wody. Zbiornik, szczotki i stacja w zestawie.",
+        "description": "Robot odkurzająco-mopujący z ekosystemu Xiaomi. Mapuje kilka pięter, edytowalne mapy, wirtualne granice, trzy poziomy wody. Tryb mokry działa nierówno, ale suchy dobrze zbiera kurz. Zbiornik, szczotki i stacja w zestawie, plus zapasowe materiały: dodatkowe szczotki, filtry i nakładki do mopowania.",
         "marketNote": "widełki 150–400 zł",
         "details": [
           {
             "label": "Funkcje",
             "value": "Odkurzanie, mopowanie, suszenie"
+          },
+          {
+            "label": "Mopowanie",
+            "value": "tryb mokry działa nierówno, suchy dobrze zbiera kurz"
+          },
+          {
+            "label": "Zapasowe części",
+            "value": "szczotki, filtry, nakładki do mopowania"
           }
         ]
       },
@@ -382,8 +398,8 @@ window.I18N = {
       "airfryer": {
         "title": "Air fryer",
         "category": "Kuchnia",
-        "condition": "Używany, sprawny",
-        "description": "Air fryer na blat. Gotuje gorącym powietrzem zamiast oleju. Wciąż w pudełku po przeprowadzce.",
+        "condition": "Używany, działa, z widocznym zużyciem",
+        "description": "Air fryer na blat. Gotuje gorącym powietrzem zamiast oleju. Nie jest w najlepszym stanie i nie ma już pudełka, ale gotuję w nim codziennie.",
         "marketNote": "średnia półka, 4–5 l",
         "details": []
       },
@@ -412,22 +428,9 @@ window.I18N = {
         "title": "Składana suszarka do ubrań",
         "category": "Dom",
         "condition": "Używana, w dobrym stanie",
-        "description": "Składana suszarka do ubrań, metalowa rama z poprzeczkami do wieszania. Rozkładasz ją w pokoju, suszysz na niej pranie, potem składasz na płasko i stawiasz w rogu albo chowasz za drzwi. Rama jest prosta, bez rdzy, zawiasy działają. Nie ma na niej żadnej metki, więc nie powiem ci ani marki, ani dokładnego rozmiaru, ale wytrzymuje niezłą porcję mokrego prania, nie ugina się.",
+        "description": "To składana suszarka do ubrań.",
         "marketNote": "35–70 zł za używane",
-        "details": [
-          {
-            "label": "Typ",
-            "value": "składana, metalowa rama"
-          },
-          {
-            "label": "Marka",
-            "value": "bez metki"
-          },
-          {
-            "label": "Po złożeniu",
-            "value": "płasko, na szerokość poprzeczek"
-          }
-        ]
+        "details": []
       },
       "electrolux-kettle": {
         "title": "Czajnik elektryczny Electrolux",
@@ -454,7 +457,7 @@ window.I18N = {
         "title": "Filtr cząstek IKEA FÖRNUFTIG",
         "category": "Dom",
         "condition": "Nowy, nieużyty",
-        "description": "Oryginalny filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG - biała plisowana wkładka w czarnej ramce z pianki, która łapie kurz, pyłki i dym papierosowy. Nie da się go umyć - robi się szary i wtedy wyrzucasz go, wkładając nowy. Ten jest nieużyty - kupiłem zapas, a mieszkanie było już puste, kiedy w końcu miałem go zamontować. 25 na 39 cm, wpada prosto do FÖRNUFTIG.",
+        "description": "Nieużyty filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG.",
         "marketNote": "pojedynczy filtr w ikea.pl",
         "details": [
           {
@@ -464,10 +467,6 @@ window.I18N = {
           {
             "label": "Wymiary",
             "value": "25 × 39 cm"
-          },
-          {
-            "label": "Użycie",
-            "value": "tylko do wymiany, nie da się umyć"
           }
         ]
       },
@@ -475,7 +474,7 @@ window.I18N = {
         "title": "Mata magnetyczna iFixit FixMat z narzędziami",
         "category": "Narzędzia",
         "condition": "Używana, w dobrym stanie",
-        "description": "Mata magnetyczna iFixit ESD - niebieska mata do rysowania w czarnej ramce, na której rozbierasz telefon, żeby śrubki nie rozjeżdżały się po stole. Mata jest antystatyczna, można na niej pisać markerem i przetrzeć. Na zdjęciu jest wyjęta z pudełka, leży na tym pudełku. Na macie leżą jeszcze szpikulec magnetyczny, pęsetka i mała szczoteczka - one idą w pakiecie. Drobne elementy telefonu na zdjęciu pochodzą z naprawy, to nie jest część tej oferty.",
+        "description": "Mata magnetyczna iFixit FixMat. W zestawie szpikulec, pęsetka i szczoteczka.",
         "marketNote": "nowa u botland.com.pl, 152,50 zł",
         "details": [
           {
@@ -485,10 +484,6 @@ window.I18N = {
           {
             "label": "Model",
             "value": "FixMat"
-          },
-          {
-            "label": "Powierzchnia",
-            "value": "do pisania, da się przetrzeć"
           },
           {
             "label": "W komplecie",
