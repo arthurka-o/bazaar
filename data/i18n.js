@@ -198,10 +198,10 @@ window.I18N = {
         ]
       },
       "samsung-cj79": {
-        "title": "Monitor ultrawide Samsung CJ79 34″ z lampką FunLight",
+        "title": "Monitor ultrawide Samsung CJ79 34″ z lampką FunLicht",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolity czerwony, niebieski i gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka i lampka na monitor FunLight, zamontowana na górze ekranu.",
+        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolity czerwony, niebieski i gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka i lampka na monitor FunLicht Glow, zamontowana na górze ekranu - listwa z czujnikiem ruchu, więc sama się włącza i wyłącza, a temperaturę barwy i jasność ustawia się płynnie.",
         "marketNote": "widełki 850–1400 zł",
         "details": [
           {
@@ -218,7 +218,7 @@ window.I18N = {
           },
           {
             "label": "W zestawie",
-            "value": "lampka na monitor FunLight"
+            "value": "lampka na monitor FunLicht Glow, czujnik ruchu"
           }
         ]
       },
@@ -226,7 +226,7 @@ window.I18N = {
         "title": "Monitor gamingowy HP OMEN X 27 z lampką Xiaomi",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampka na monitor Xiaomi, zamontowana na górze ekranu.",
+        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampa Xiaomi Mi Computer Monitor Light Bar, zamontowana na górze ekranu.",
         "marketNote": "sztuka z outletu w Neonet, 1035 zł",
         "details": [
           {
@@ -239,7 +239,7 @@ window.I18N = {
           },
           {
             "label": "W zestawie",
-            "value": "lampka na monitor Xiaomi"
+            "value": "Xiaomi Mi Computer Monitor Light Bar"
           }
         ]
       },

@@ -112,7 +112,7 @@ window.ITEMS = [
   },
   {
     id: "samsung-cj79",
-    title: "Samsung CJ79 34″ ultrawide monitor with FunLight lamp",
+    title: "Samsung CJ79 34″ ultrawide monitor with FunLicht lamp",
     category: "Electronics",
     condition: "Used, no dead pixels",
     status: "available",
@@ -122,7 +122,7 @@ window.ITEMS = [
     marketPrice: 1200,
     marketBasis: "used",
     marketNote: "850–1 400 zł range",
-    description: "34-inch curved ultrawide, 3440 × 1440 at 100 Hz, VA panel. Shown here on solid red, blue and a game — panel is clean. Thunderbolt 3, HDMI and DisplayPort. Comes with the stand and the FunLight screen lamp clipped on top of it.",
+    description: "34-inch curved ultrawide, 3440 × 1440 at 100 Hz, VA panel. Shown here on solid red, blue and a game — panel is clean. Thunderbolt 3, HDMI and DisplayPort. Comes with the stand and the FunLicht Glow screen lamp clipped on top of it - a light bar with a motion sensor, so it switches itself on and off, and stepless colour temperature and brightness.",
     photos: [
       "images/items/samsung-cj79-3.webp",
       "images/items/samsung-cj79-4.webp",
@@ -133,7 +133,7 @@ window.ITEMS = [
       { label: "Model", value: "CJ79 (LC34J791)" },
       { label: "Panel", value: "34\u2033 3440 \u00d7 1440, 100 Hz, VA, 1500R" },
       { label: "Ports", value: "Thunderbolt 3, HDMI, DisplayPort" },
-      { label: "Also included", value: "FunLight screen lamp" },
+      { label: "Also included", value: "FunLicht Glow screen lamp, motion sensor" },
     ],
   },
   {
@@ -149,7 +149,7 @@ window.ITEMS = [
     marketBasis: "used",
     marketNote: "outlet unit at Neonet, 1035 zł",
     marketSource: "https://www.neonet.pl/p/1558765-monitor-hp-outlet-omen-x-27-gaming-1440p-240hz-omen-blast.html",
-    description: "27-inch QHD gaming monitor at 240 Hz, TN panel, 1 ms. Shown here on solid red, blue and in-game. Fast and clean, the stand is a bit chunky. The Xiaomi screen lamp clipped on top of it is included.",
+    description: "27-inch QHD gaming monitor at 240 Hz, TN panel, 1 ms. Shown here on solid red, blue and in-game. Fast and clean, the stand is a bit chunky. The Xiaomi Mi Computer Monitor Light Bar clipped on top of it is included.",
     photos: [
       "images/items/hp-omen-x27-3.webp",
       "images/items/hp-omen-x27-1.webp",
@@ -158,7 +158,7 @@ window.ITEMS = [
     details: [
       { label: "Model", value: "OMEN X 27 (6FN07AA)" },
       { label: "Panel", value: "27\u2033 2560 \u00d7 1440, 240 Hz, TN, 1 ms" },
-      { label: "Also included", value: "Xiaomi screen lamp" },
+      { label: "Also included", value: "Xiaomi Mi Computer Monitor Light Bar" },
     ],
   },
   {
