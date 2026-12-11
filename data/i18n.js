@@ -449,11 +449,11 @@ window.I18N = {
         "details": []
       },
       "electrolux-kettle": {
-        "title": "Czajnik elektryczny Electrolux",
+        "title": "Czajnik elektryczny Electrolux EEWA7700",
         "category": "Kuchnia",
         "condition": "Używany, sprawny",
-        "description": "Czajnik elektryczny Electrolux, stalowa obudowa. Bezprzewodowy, więc podnosisz go z podstawki i nalewasz, nie ciągnąc kabla po blacie. Gotuje i sam się wyłącza, kiedy woda jest gotowa, a poziom wody widać w okienku z boku. Naklejka z numerem modelu zrobiła się nieczytelna od lat przecierania, więc nie powiem ci dokładnego modelu ani pojemności - to jeden ze standardowych rozmiarów. Działa poprawnie, nie cieknie, utrzymuję go w czystości.",
-        "marketNote": "35–150 zł na OLX",
+        "description": "Czajnik Electrolux EEWA7700. 2400 W, 1,7 litra, stalowa obudowa. Podnosi się z podstawki, a na uchwycie jest wyświetlacz z regulacją temperatury.",
+        "marketNote": "model wycofany, używane 35–99 zł na OLX",
         "details": [
           {
             "label": "Producent",
@@ -461,11 +461,19 @@ window.I18N = {
           },
           {
             "label": "Model",
-            "value": "naklejka ztrzarta, brak numeru"
+            "value": "EEWA7700"
+          },
+          {
+            "label": "Moc",
+            "value": "2400 W"
+          },
+          {
+            "label": "Pojemność",
+            "value": "1,7 l"
           },
           {
             "label": "Podstawka",
-            "value": "bezprzewodowa, zostaje na blacie"
+            "value": "bezprzewodowa, obrotowa 360°"
           }
         ]
       },
