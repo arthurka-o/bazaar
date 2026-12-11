@@ -438,7 +438,11 @@ a { color: inherit; }
   top: .7rem;
   right: .7rem;
   z-index: 2;
-  padding: .15rem .45rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: .12rem;
+  padding: .2rem .45rem;
   background: var(--accent);
   color: var(--ink);
   border: 1.5px solid var(--ink);
@@ -448,6 +452,23 @@ a { color: inherit; }
   font-size: 1.4rem;
   line-height: 1.05;
   transform: rotate(2.5deg);
+}
+
+.price-tag .was-price {
+  font-size: .8em;
+  font-weight: 600;
+}
+
+.was-price {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  opacity: .62;
+}
+
+.detail-price-row .was-price {
+  font-family: var(--mono);
+  font-size: 1.15rem;
+  font-weight: 600;
 }
 
 .stamp {

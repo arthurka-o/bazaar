@@ -188,6 +188,14 @@
 
   /* ---------- catalogue ---------- */
 
+  /* The price we first asked, struck through next to the current one. */
+  function wasPriceHTML(item) {
+    const was = Number(item.wasPrice);
+    const now = Number(item.price);
+    if (!Number.isFinite(was) || was <= 0 || !Number.isFinite(now) || was <= now) return "";
+    return `<del class="was-price" title="${escapeHTML(t("wasPrice"))}">${escapeHTML(money(was))}</del>`;
+  }
+
   function cardHTML(item) {
     const status = statusOf(item);
     const photos = photosOf(item);
@@ -199,7 +207,7 @@
         <div class="card-media">
           ${media}
           <span class="card-no">${itemNo(item)}</span>
-          <span class="price-tag">${escapeHTML(money(item.price))}</span>
+          <span class="price-tag">${wasPriceHTML(item)}<span class="price-now">${escapeHTML(money(item.price))}</span></span>
           ${status !== "available" ? `<span class="stamp">${escapeHTML(statusLabel(status))}</span>` : ""}
         </div>
         <div class="card-body">
@@ -304,6 +312,7 @@
           <h2 class="detail-title" id="detail-title">${escapeHTML(item.title)}</h2>
           <div class="detail-price-row">
             <span class="detail-price">${escapeHTML(money(item.price))}</span>
+            ${wasPriceHTML(item)}
             ${item.condition ? `<span class="detail-cond">${escapeHTML(item.condition)}</span>` : ""}
           </div>
           ${marketHTML(item)}
