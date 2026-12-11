@@ -374,7 +374,7 @@ window.I18N = {
         "title": "Monitory studyjne Edifier MR4, biała para",
         "category": "Audio",
         "condition": "Używany, sprawny",
-        "description": "Aktywne monitory studyjne 2.0 w kolorze białym. Głośnik niskotonowy 4 cale i jedwabny tweeter kopułkowy 1 cal, 42 W RMS. Z przodu gniazda AUX i słuchawkowe oraz gałka głośności, z tyłu bas i sopran, wejście RCA. W zestawie kabel głośnikowy i zasilający.",
+        "description": "Aktywne monitory studyjne 2.0 w kolorze białym. Głośnik niskotonowy 4 cale i jedwabny tweeter kopułkowy 1 cal, 42 W RMS. Z przodu gniazda AUX i słuchawkowe oraz gałka głośności, z tyłu bas i sopran, wejścia RCA i zbalansowane 6,35 mm. Teraz są podłączone do interfejsu Universal Audio Volt 2, po jednym kablu na kanał - dwa kable 6,35 mm jack-jack dołączam do monitorów. W zestawie kabel głośnikowy i zasilający.",
         "marketNote": "nowe w Media Expert, 349 zł",
         "details": [
           {
@@ -391,7 +391,15 @@ window.I18N = {
           },
           {
             "label": "Wejścia",
-            "value": "RCA, z przodu AUX 3,5 mm i słuchawkowe"
+            "value": "RCA i zbalansowane 6,35 mm TRS, z przodu AUX 3,5 mm i słuchawkowe"
+          },
+          {
+            "label": "Kable",
+            "value": "2 × 6,35 mm zbalansowane, w zestawie"
+          },
+          {
+            "label": "Interfejs",
+            "value": "Universal Audio Volt 2"
           }
         ]
       },

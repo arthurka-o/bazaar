@@ -327,7 +327,7 @@ window.ITEMS = [
     marketBasis: "new",
     marketNote: "new at Media Expert, 349 zł",
     marketSource: "https://www.mediaexpert.pl/komputery-i-tablety/sluchawki-i-glosniki-komputerowe/glosniki-komputerowe/glosniki-edifier-mr4-2-0-bialy",
-    description: "Active 2.0 studio monitors in white. 4-inch woofer and 1-inch silk dome tweeter, 42 W RMS. Front AUX and headphone jacks with the volume knob, bass and treble on the back, RCA in. Comes with its speaker wire and power cable.",
+    description: "Active 2.0 studio monitors in white. 4-inch woofer and 1-inch silk dome tweeter, 42 W RMS. Front AUX and headphone jacks with the volume knob, bass and treble on the back, RCA and balanced 6.35 mm inputs. Right now they sit connected to a Universal Audio Volt 2 interface, one cable per channel, and the two 6.35 mm jack-to-jack cables go with them. Comes with its speaker wire and power cable.",
     photos: [
       "images/items/edifier-1.webp",
       "images/items/edifier-2.webp",
@@ -337,7 +337,9 @@ window.ITEMS = [
       { label: "Model", value: "Edifier MR4, white" },
       { label: "Power", value: "42 W RMS" },
       { label: "Drivers", value: "4\" woofer, 1\" silk dome tweeter" },
-      { label: "Inputs", value: "RCA, front 3.5 mm AUX and headphone" },
+      { label: "Inputs", value: "RCA and balanced 6.35 mm TRS, front 3.5 mm AUX and headphone" },
+      { label: "Cables", value: "2 × 6.35 mm balanced, included" },
+      { label: "Plugs into", value: "Universal Audio Volt 2 interface" },
     ],
   },
   {
