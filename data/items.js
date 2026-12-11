@@ -367,8 +367,15 @@ window.ITEMS = [
     marketBasis: "typical",
     marketNote: "basic mini stepper",
     marketSource: "https://www.mediaexpert.pl/sport-i-rekreacja/fitness-i-silownia/steppery-i-twistery/stepper-hms-s3033-mini-skosny-z-linkami-zielony",
-    description: "Push down with your heels to walk in place. Under-desk or home gym, folds flat under the bed.",
-    photos: [],
+    description: "Folding mini stepper - the pedals fold flat against the frame, so it stands on its side in a corner. GyMex, blue metal frame, black pedals with a raised non-slip surface and a small display on the handle. Push down with your heels and walk in place. Good for a home gym or under the desk.",
+    photos: [
+      "images/items/stepper-1.webp",
+    ],
+    details: [
+      { label: "Brand", value: "GyMex" },
+      { label: "Display", value: "small screen on the handle" },
+      { label: "Folds", value: "pedals fold flat" },
+    ],
   },
   {
     id: "xiaomi-scale",
@@ -443,12 +450,38 @@ window.ITEMS = [
     marketNote: "single filter at ikea.pl",
     marketSource: "https://www.ikea.com/pl/pl/p/foernuftig-filtr-do-usuwania-czasteczek-10461944/",
     productUrl: "https://www.ikea.com/pl/pl/p/foernuftig-filtr-do-usuwania-czasteczek-10461944/",
-    description: "Genuine IKEA particle filter for the FÖRNUFTIG air purifier, the white non-woven sheet that catches dust, pollen and cigarette smoke. It cannot be washed - when it turns grey you throw it away and fit a new one. This one is unused: I bought a spare and the flat was already empty by the time I came to fit it. 25 by 39 cm, it drops straight into the FÖRNUFTIG.",
-    photos: [],
+    description: "Genuine IKEA particle filter for the FÖRNUFTIG air purifier - the white pleated sheet in a black foam frame that catches dust, pollen and cigarette smoke. It cannot be washed - when it turns grey you throw it away and fit a new one. This one is unused: I bought a spare and the flat was already empty by the time I came to fit it. 25 by 39 cm, it drops straight into the FÖRNUFTIG.",
+    photos: [
+      "images/items/ikea-filter-fornuftig-1.webp",
+    ],
     details: [
       { label: "Fits", value: "IKEA FÖRNUFTIG air purifier" },
       { label: "Size", value: "25 \u00d7 39 cm" },
       { label: "Use", value: "replace only, cannot be washed" },
+    ],
+  },
+  {
+    id: "ifixit-project-tray",
+    title: "iFixit FixMat magnetic project tray with tools",
+    category: "Tools",
+    condition: "Used, good",
+    status: "available",
+    price: 100,
+    marketPrice: 152.5,
+    marketEuro: 34,
+    marketBasis: "new",
+    marketNote: "new one at botland.com.pl, 152,50 zł",
+    marketSource: "https://botland.com.pl/pozostale-narzedzia/25850-ifixit-fixmat-magnetyczna-mata-serwisowa-z-tablica-suchoscieralna-if145-491-1-0856235006818.html",
+    productUrl: "https://botland.com.pl/pozostale-narzedzia/25850-ifixit-fixmat-magnetyczna-mata-serwisowa-z-tablica-suchoscieralna-if145-491-1-0856235006818.html",
+    description: "iFixit ESD magnetic project tray - the blue dry-erase mat in its frame, the thing you take a phone apart on so the screws do not walk across the table. The mat is antistatic, you can write on it with a marker and wipe it clean. In the photo it is out of its box, lying on the box. On the mat are a magnetic spudger, a pair of tweezers and a small brush - those come with it. The small phone parts in the picture are from a repair, they are not part of this.",
+    photos: [
+      "images/items/ifixit-tray-1.webp",
+    ],
+    details: [
+      { label: "Maker", value: "iFixit" },
+      { label: "Model", value: "FixMat" },
+      { label: "Surface", value: "dry-erase, writable" },
+      { label: "With", value: "spudger, tweezers, brush" },
     ],
   },
   {

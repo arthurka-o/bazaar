@@ -454,7 +454,7 @@ window.I18N = {
         "title": "Filtr cząstek IKEA FÖRNUFTIG",
         "category": "Dom",
         "condition": "Nowy, nieużyty",
-        "description": "Oryginalny filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG - biała włóknina, która łapie kurz, pyłki i dym papierosowy. Nie da się go umyć - robi się szary i wtedy wyrzucasz go, wkładając nowy. Ten jest nieużyty - kupiłem zapas, a mieszkanie było już puste, kiedy w końcu miałem go zamontować. 25 na 39 cm, wpada prosto do FÖRNUFTIG.",
+        "description": "Oryginalny filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG - biała plisowana wkładka w czarnej ramce z pianki, która łapie kurz, pyłki i dym papierosowy. Nie da się go umyć - robi się szary i wtedy wyrzucasz go, wkładając nowy. Ten jest nieużyty - kupiłem zapas, a mieszkanie było już puste, kiedy w końcu miałem go zamontować. 25 na 39 cm, wpada prosto do FÖRNUFTIG.",
         "marketNote": "pojedynczy filtr w ikea.pl",
         "details": [
           {
@@ -471,13 +471,51 @@ window.I18N = {
           }
         ]
       },
+      "ifixit-project-tray": {
+        "title": "Mata magnetyczna iFixit FixMat z narzędziami",
+        "category": "Narzędzia",
+        "condition": "Używana, w dobrym stanie",
+        "description": "Mata magnetyczna iFixit ESD - niebieska mata do rysowania w czarnej ramce, na której rozbierasz telefon, żeby śrubki nie rozjeżdżały się po stole. Mata jest antystatyczna, można na niej pisać markerem i przetrzeć. Na zdjęciu jest wyjęta z pudełka, leży na tym pudełku. Na macie leżą jeszcze szpikulec magnetyczny, pęsetka i mała szczoteczka - one idą w pakiecie. Drobne elementy telefonu na zdjęciu pochodzą z naprawy, to nie jest część tej oferty.",
+        "marketNote": "nowa u botland.com.pl, 152,50 zł",
+        "details": [
+          {
+            "label": "Producent",
+            "value": "iFixit"
+          },
+          {
+            "label": "Model",
+            "value": "FixMat"
+          },
+          {
+            "label": "Powierzchnia",
+            "value": "do pisania, da się przetrzeć"
+          },
+          {
+            "label": "W komplecie",
+            "value": "szpikulec, pęsetka, szczoteczka"
+          }
+        ]
+      },
       "stepper": {
         "title": "Stepper",
         "category": "Fitness",
         "condition": "Używany",
-        "description": "Naciskasz piętami i chodzisz w miejscu. Pod biurko albo do domowej siłowni, składa się na płasko i wchodzi pod łóżko.",
+        "description": "Składany mini stepper - pedały składają się płasko do ramy, więc stawia się go na boku w rogu. GyMex, niebieska metalowa rama, czarne pedały z wypustkami antypoślizgowymi i mały wyświetlacz na rączce. Naciskasz piętami i chodzisz w miejscu. Dobre do domowej siłowni albo pod biurko.",
         "marketNote": "podstawowy mini stepper",
-        "details": []
+        "details": [
+          {
+            "label": "Marka",
+            "value": "GyMex"
+          },
+          {
+            "label": "Wyświetlacz",
+            "value": "mały ekran na rączce"
+          },
+          {
+            "label": "Składanie",
+            "value": "pedały składają się na płasko"
+          }
+        ]
       }
     }
   }
