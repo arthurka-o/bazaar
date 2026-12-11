@@ -496,6 +496,31 @@ window.I18N = {
           }
         ]
       },
+      "pinecil": {
+        "title": "Inteligentna mini lutownica PINE64 Pinecil",
+        "category": "Narzędzia",
+        "condition": "Używana, w dobrym stanie",
+        "description": "Inteligentna mini lutownica od Pine64 - Pinecil. Mała lutownica, którą podłączasz do dowolnej ładowarki USB-C albo powerbanku, więc nie ma przewodu z sieci. Na obudowie jest mały ekran i dwa przyciski - ustawiasz temperaturę i lutownica ją trzyma. Rozgrzewa się w kilka sekund. Stożkowy grot odkręca się jedną śrubką, a na zdjęciu obok leży zapasowy grot. Jest z oryginalnym pudełkiem.",
+        "marketNote": "nowe u botland.com.pl, 179,90 zł",
+        "details": [
+          {
+            "label": "Producent",
+            "value": "PINE64"
+          },
+          {
+            "label": "Model",
+            "value": "Pinecil"
+          },
+          {
+            "label": "Zasilanie",
+            "value": "USB-C"
+          },
+          {
+            "label": "Grot",
+            "value": "stożkowy, na jedną śrubkę"
+          }
+        ]
+      },
       "stepper": {
         "title": "Stepper",
         "category": "Fitness",
