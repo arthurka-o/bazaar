@@ -109,6 +109,8 @@
     setMeta('meta[name="description"]', t("metaDescription"));
     setMeta('meta[property="og:title"]', t("ogTitle"));
     setMeta('meta[property="og:description"]', t("ogDescription"));
+    setMeta('meta[name="twitter:title"]', t("ogTitle"));
+    setMeta('meta[name="twitter:description"]', t("ogDescription"));
     $$("[data-i18n]").forEach((el) => {
       const value = ui[el.dataset.i18n];
       if (typeof value === "string") el.innerHTML = value;
@@ -146,7 +148,7 @@
     const translated = t("ticker");
     if (Array.isArray(translated) && translated.length) return translated;
     if (Array.isArray(seller.ticker) && seller.ticker.length) return seller.ticker;
-    return ["Everything must go", "Pickup only", "Prices are final"];
+    return ["Everything must go", "Pickup only", "Prices are negotiable"];
   }
 
   function renderTicker() {
