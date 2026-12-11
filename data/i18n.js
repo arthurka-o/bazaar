@@ -404,19 +404,27 @@ window.I18N = {
         "details": []
       },
       "xiaomi-scale": {
-        "title": "Waga łazienkowa Xiaomi",
+        "title": "Waga Xiaomi Mi Body Composition Scale 2",
         "category": "Dom",
         "condition": "Używana, działa",
-        "description": "Inteligentna waga łazienkowa Xiaomi ze szklaną tarczą, około 30 cm na kwadrat, taka, która wysyła wagę do telefonu przez Bluetooth i trzyma historię pomiarów w aplikacji Xiaomi razem ze składem ciała. Nie jestem pewien, jaki to model - naklejka pod spodem się zetrzeła - więc wolę powiedzieć wprost, niż zgadywać nazwę. Waży dokładnie i łączy się bez problemu, po prostu nie przyda się w nowym mieszkaniu. Cztery nóżki i klapka na baterie są na miejscu.",
-        "marketNote": "30–60 zł na OLX",
+        "description": "Waga Xiaomi Mi Body Composition Scale 2, 30 × 30 cm, szklana tarcza. Łączy się z telefonem przez Bluetooth i synchronizuje się z aplikacją Mi Home. Baterie w niej są moje, ładowalne - dołączam je do wagi. Stała w sypialni, a nie w łazience, więc nie ma w niej wilgoci.",
+        "marketNote": "nowa w mi.com, 109 zł, używane 50–80 zł",
         "details": [
           {
+            "label": "Model",
+            "value": "Mi Body Composition Scale 2"
+          },
+          {
             "label": "Wymiary",
-            "value": "ok. 30 × 30 cm, szkło"
+            "value": "30 × 30 cm, szkło"
           },
           {
             "label": "Łączenie",
-            "value": "Bluetooth, aplikacja Xiaomi"
+            "value": "Bluetooth, aplikacja Mi Home"
+          },
+          {
+            "label": "Baterie",
+            "value": "4 × AAA ładowalne, w zestawie"
           },
           {
             "label": "Waży do",
