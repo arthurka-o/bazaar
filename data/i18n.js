@@ -198,10 +198,10 @@ window.I18N = {
         ]
       },
       "samsung-cj79": {
-        "title": "Monitor ultrawide Samsung CJ79 34″",
+        "title": "Monitor ultrawide Samsung CJ79 34″ z lampką FunLicht",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolity czerwony, niebieski i gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka.",
+        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolity czerwony, niebieski i gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka i lampka na monitor FunLicht Glow, zamontowana na górze ekranu - listwa z czujnikiem ruchu, więc sama się włącza i wyłącza, a temperaturę barwy i jasność ustawia się płynnie.",
         "marketNote": "widełki 850–1400 zł",
         "details": [
           {
@@ -215,14 +215,18 @@ window.I18N = {
           {
             "label": "Porty",
             "value": "Thunderbolt 3, HDMI, DisplayPort"
+          },
+          {
+            "label": "W zestawie",
+            "value": "lampka na monitor FunLicht Glow, czujnik ruchu"
           }
         ]
       },
       "hp-omen-x27": {
-        "title": "Monitor gamingowy HP OMEN X 27",
+        "title": "Monitor gamingowy HP OMEN X 27 z lampką Xiaomi",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna.",
+        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampa Xiaomi Mi Computer Monitor Light Bar z pilotem bezprzewodowym i ładowalnymi bateriami, zamontowana na górze ekranu.",
         "marketNote": "sztuka z outletu w Neonet, 1035 zł",
         "details": [
           {
@@ -232,6 +236,14 @@ window.I18N = {
           {
             "label": "Matryca",
             "value": "27″ 2560 × 1440, 240 Hz, TN, 1 ms"
+          },
+          {
+            "label": "W zestawie",
+            "value": "Xiaomi Mi Computer Monitor Light Bar z pilotem bezprzewodowym"
+          },
+          {
+            "label": "Baterie",
+            "value": "ładowalne, w zestawie"
           }
         ]
       },
@@ -320,7 +332,7 @@ window.I18N = {
         "title": "Hulajnoga elektryczna HX X9 Max",
         "category": "Mobilność",
         "condition": "Używany, jeździ",
-        "description": "Składana hulajnoga 48 V, wersja X9 Max z silnikiem 550 W. Wyświetlacz cyfrowy, światła przednie i tylne, opony 10 cali, wymienny akumulator 15,6 Ah. Akumulator trzyma, jeździ się dobrze. Dobra na krótkie przejazdy do sklepu albo do metra.",
+        "description": "Składana hulajnoga 48 V, wersja X9 Max z silnikiem 550 W. Wyświetlacz cyfrowy, światła przednie i tylne, opony 10 cali, wymienny akumulator 15,6 Ah. Akumulator trzyma, jeździ się dobrze. Wymaga trochę serwisu - klocki hamulcowe są zużyte, więc hamulce nie są tak mocne, jak powinny być. Mimo to jest w porządku, jeźdże na niej codziennie. Dobra na krótkie przejazdy do sklepu albo do metra.",
         "marketNote": "sklep HXE",
         "details": [
           {
@@ -345,12 +357,20 @@ window.I18N = {
         "title": "Robot sprzątający Viomi V3",
         "category": "Dom",
         "condition": "Używany, sprawny",
-        "description": "Robot odkurzająco-mopujący z ekosystemu Xiaomi. Mapuje kilka pięter, edytowalne mapy, wirtualne granice, trzy poziomy wody. Zbiornik, szczotki i stacja w zestawie.",
+        "description": "Robot odkurzająco-mopujący z ekosystemu Xiaomi. Mapuje kilka pięter, edytowalne mapy, wirtualne granice, trzy poziomy wody. Tryb mokry działa nierówno, ale suchy dobrze zbiera kurz. Zbiornik, szczotki i stacja w zestawie, plus zapasowe materiały: dodatkowe szczotki, filtry i nakładki do mopowania.",
         "marketNote": "widełki 150–400 zł",
         "details": [
           {
             "label": "Funkcje",
             "value": "Odkurzanie, mopowanie, suszenie"
+          },
+          {
+            "label": "Mopowanie",
+            "value": "tryb mokry działa nierówno, suchy dobrze zbiera kurz"
+          },
+          {
+            "label": "Zapasowe części",
+            "value": "szczotki, filtry, nakładki do mopowania"
           }
         ]
       },
@@ -358,7 +378,7 @@ window.I18N = {
         "title": "Monitory studyjne Edifier MR4, biała para",
         "category": "Audio",
         "condition": "Używany, sprawny",
-        "description": "Aktywne monitory studyjne 2.0 w kolorze białym. Głośnik niskotonowy 4 cale i jedwabny tweeter kopułkowy 1 cal, 42 W RMS. Z przodu gniazda AUX i słuchawkowe oraz gałka głośności, z tyłu bas i sopran, wejście RCA. W zestawie kabel głośnikowy i zasilający.",
+        "description": "Aktywne monitory studyjne 2.0 w kolorze białym. Głośnik niskotonowy 4 cale i jedwabny tweeter kopułkowy 1 cal, 42 W RMS. Z przodu gniazda AUX i słuchawkowe oraz gałka głośności, z tyłu bas i sopran, wejścia RCA i zbalansowane 6,35 mm. Teraz są podłączone do interfejsu Universal Audio Volt 2, po jednym kablu na kanał - dwa kable 6,35 mm jack-jack dołączam do monitorów. W zestawie kabel głośnikowy i zasilający.",
         "marketNote": "nowe w Media Expert, 349 zł",
         "details": [
           {
@@ -375,32 +395,48 @@ window.I18N = {
           },
           {
             "label": "Wejścia",
-            "value": "RCA, z przodu AUX 3,5 mm i słuchawkowe"
+            "value": "RCA i zbalansowane 6,35 mm TRS, z przodu AUX 3,5 mm i słuchawkowe"
+          },
+          {
+            "label": "Kable",
+            "value": "2 × 6,35 mm zbalansowane, w zestawie"
+          },
+          {
+            "label": "Interfejs",
+            "value": "Universal Audio Volt 2"
           }
         ]
       },
       "airfryer": {
         "title": "Air fryer",
         "category": "Kuchnia",
-        "condition": "Używany, sprawny",
-        "description": "Air fryer na blat. Gotuje gorącym powietrzem zamiast oleju. Wciąż w pudełku po przeprowadzce.",
+        "condition": "Używany, działa, z widocznym zużyciem",
+        "description": "Air fryer na blat. Gotuje gorącym powietrzem zamiast oleju. Nie jest w najlepszym stanie i nie ma już pudełka, ale gotuję w nim codziennie.",
         "marketNote": "średnia półka, 4–5 l",
         "details": []
       },
       "xiaomi-scale": {
-        "title": "Waga łazienkowa Xiaomi",
+        "title": "Waga Xiaomi Mi Body Composition Scale 2",
         "category": "Dom",
         "condition": "Używana, działa",
-        "description": "Inteligentna waga łazienkowa Xiaomi ze szklaną tarczą, około 30 cm na kwadrat, taka, która wysyła wagę do telefonu przez Bluetooth i trzyma historię pomiarów w aplikacji Xiaomi razem ze składem ciała. Nie jestem pewien, jaki to model - naklejka pod spodem się zetrzeła - więc wolę powiedzieć wprost, niż zgadywać nazwę. Waży dokładnie i łączy się bez problemu, po prostu nie przyda się w nowym mieszkaniu. Cztery nóżki i klapka na baterie są na miejscu.",
-        "marketNote": "30–60 zł na OLX",
+        "description": "Waga Xiaomi Mi Body Composition Scale 2, 30 × 30 cm, szklana tarcza. Łączy się z telefonem przez Bluetooth i synchronizuje się z aplikacją Mi Home. Baterie w niej są moje, ładowalne - dołączam je do wagi. Stała w sypialni, a nie w łazience, więc nie ma w niej wilgoci.",
+        "marketNote": "nowa w mi.com, 109 zł, używane 50–80 zł",
         "details": [
           {
+            "label": "Model",
+            "value": "Mi Body Composition Scale 2"
+          },
+          {
             "label": "Wymiary",
-            "value": "ok. 30 × 30 cm, szkło"
+            "value": "30 × 30 cm, szkło"
           },
           {
             "label": "Łączenie",
-            "value": "Bluetooth, aplikacja Xiaomi"
+            "value": "Bluetooth, aplikacja Mi Home"
+          },
+          {
+            "label": "Baterie",
+            "value": "4 × AAA ładowalne, w zestawie"
           },
           {
             "label": "Waży do",
@@ -412,29 +448,16 @@ window.I18N = {
         "title": "Składana suszarka do ubrań",
         "category": "Dom",
         "condition": "Używana, w dobrym stanie",
-        "description": "Składana suszarka do ubrań, metalowa rama z poprzeczkami do wieszania. Rozkładasz ją w pokoju, suszysz na niej pranie, potem składasz na płasko i stawiasz w rogu albo chowasz za drzwi. Rama jest prosta, bez rdzy, zawiasy działają. Nie ma na niej żadnej metki, więc nie powiem ci ani marki, ani dokładnego rozmiaru, ale wytrzymuje niezłą porcję mokrego prania, nie ugina się.",
+        "description": "To składana suszarka do ubrań.",
         "marketNote": "35–70 zł za używane",
-        "details": [
-          {
-            "label": "Typ",
-            "value": "składana, metalowa rama"
-          },
-          {
-            "label": "Marka",
-            "value": "bez metki"
-          },
-          {
-            "label": "Po złożeniu",
-            "value": "płasko, na szerokość poprzeczek"
-          }
-        ]
+        "details": []
       },
       "electrolux-kettle": {
-        "title": "Czajnik elektryczny Electrolux",
+        "title": "Czajnik elektryczny Electrolux EEWA7700",
         "category": "Kuchnia",
         "condition": "Używany, sprawny",
-        "description": "Czajnik elektryczny Electrolux, stalowa obudowa. Bezprzewodowy, więc podnosisz go z podstawki i nalewasz, nie ciągnąc kabla po blacie. Gotuje i sam się wyłącza, kiedy woda jest gotowa, a poziom wody widać w okienku z boku. Naklejka z numerem modelu zrobiła się nieczytelna od lat przecierania, więc nie powiem ci dokładnego modelu ani pojemności - to jeden ze standardowych rozmiarów. Działa poprawnie, nie cieknie, utrzymuję go w czystości.",
-        "marketNote": "35–150 zł na OLX",
+        "description": "Czajnik Electrolux EEWA7700. 2400 W, 1,7 litra, stalowa obudowa. Podnosi się z podstawki, a na uchwycie jest wyświetlacz z regulacją temperatury.",
+        "marketNote": "model wycofany, używane 35–99 zł na OLX",
         "details": [
           {
             "label": "Producent",
@@ -442,11 +465,19 @@ window.I18N = {
           },
           {
             "label": "Model",
-            "value": "naklejka ztrzarta, brak numeru"
+            "value": "EEWA7700"
+          },
+          {
+            "label": "Moc",
+            "value": "2400 W"
+          },
+          {
+            "label": "Pojemność",
+            "value": "1,7 l"
           },
           {
             "label": "Podstawka",
-            "value": "bezprzewodowa, zostaje na blacie"
+            "value": "bezprzewodowa, obrotowa 360°"
           }
         ]
       },
@@ -454,7 +485,7 @@ window.I18N = {
         "title": "Filtr cząstek IKEA FÖRNUFTIG",
         "category": "Dom",
         "condition": "Nowy, nieużyty",
-        "description": "Oryginalny filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG - biała plisowana wkładka w czarnej ramce z pianki, która łapie kurz, pyłki i dym papierosowy. Nie da się go umyć - robi się szary i wtedy wyrzucasz go, wkładając nowy. Ten jest nieużyty - kupiłem zapas, a mieszkanie było już puste, kiedy w końcu miałem go zamontować. 25 na 39 cm, wpada prosto do FÖRNUFTIG.",
+        "description": "Nieużyty filtr cząstek IKEA do oczyszczacza powietrza FÖRNUFTIG.",
         "marketNote": "pojedynczy filtr w ikea.pl",
         "details": [
           {
@@ -464,10 +495,6 @@ window.I18N = {
           {
             "label": "Wymiary",
             "value": "25 × 39 cm"
-          },
-          {
-            "label": "Użycie",
-            "value": "tylko do wymiany, nie da się umyć"
           }
         ]
       },
@@ -475,7 +502,7 @@ window.I18N = {
         "title": "Mata magnetyczna iFixit FixMat z narzędziami",
         "category": "Narzędzia",
         "condition": "Używana, w dobrym stanie",
-        "description": "Mata magnetyczna iFixit ESD - niebieska mata do rysowania w czarnej ramce, na której rozbierasz telefon, żeby śrubki nie rozjeżdżały się po stole. Mata jest antystatyczna, można na niej pisać markerem i przetrzeć. Na zdjęciu jest wyjęta z pudełka, leży na tym pudełku. Na macie leżą jeszcze szpikulec magnetyczny, pęsetka i mała szczoteczka - one idą w pakiecie. Drobne elementy telefonu na zdjęciu pochodzą z naprawy, to nie jest część tej oferty.",
+        "description": "Mata magnetyczna iFixit FixMat. W zestawie szpikulec, pęsetka i szczoteczka.",
         "marketNote": "nowa u botland.com.pl, 152,50 zł",
         "details": [
           {
@@ -485,10 +512,6 @@ window.I18N = {
           {
             "label": "Model",
             "value": "FixMat"
-          },
-          {
-            "label": "Powierzchnia",
-            "value": "do pisania, da się przetrzeć"
           },
           {
             "label": "W komplecie",
