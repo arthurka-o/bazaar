@@ -354,7 +354,7 @@ window.ITEMS = [
 
   {
     id: "airfryer",
-    title: "Airfryer",
+    title: "Air fryer",
     category: "Kitchen",
     condition: "Used, working",
     status: "available",

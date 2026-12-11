@@ -3,14 +3,13 @@ window.I18N = {
   "default": "en",
   "ui": {
     "en": {
-      "siteTitle": "I got banned on OLX - moving sale in Warsaw",
+      "siteTitle": "Moving sale in Warsaw",
       "itemTitle": "{item} - {site}",
-      "metaDescription": "I got banned on OLX, so I made this site to sell my stuff before moving. 3D printer, standing desk, monitors, robot, scooter and more. Pickup in Warsaw.",
+      "metaDescription": "A moving sale in Warsaw: 3D printer, standing desk, monitors, robot, scooter and more. Pickup in Warsaw, prices are negotiable.",
       "ogTitle": "Garage sale in Warsaw",
       "ogDescription": "Pickup in Warsaw, prices are negotiable.",
       "skip": "Skip to the goods",
-      "heroTitle": "<span class=\"line\">I got banned</span><span class=\"line\">on <em>OLX</em><span class=\"accent\">.</span><span class=\"hero-why\"><button type=\"button\" class=\"hero-why-btn\" aria-describedby=\"hero-why-tip\">why?</button><span class=\"hero-why-tip\" id=\"hero-why-tip\" role=\"tooltip\">One racist, schizophrenic Pole reported my OLX account because I didn't want to send the Reachy Mini Lite as a parcel. He thought I was a scammer.</span></span></span>",
-      "heroNote": "So I created this website to sell my stuff before moving.",
+      "heroTitle": "<span class=\"line\">Moving sale</span><span class=\"line\">in <em>Warsaw</em><span class=\"accent\">.</span></span>",
       "heroFine": "Pickup in Warsaw · cash, BLIK or Revolut · prices are negotiable",
       "stampLabel": "Ends in",
       "stampAria": "Time left in the sale",
@@ -60,14 +59,13 @@ window.I18N = {
       "langLabel": "Language"
     },
     "pl": {
-      "siteTitle": "Dostałem bana na OLX - sprzedaję rzeczy przed przeprowadzką",
+      "siteTitle": "Garażówka w Warszawie",
       "itemTitle": "{item} - {site}",
-      "metaDescription": "Dostałem bana na OLX, więc zrobiłem tę stronę, żeby sprzedać rzeczy przed przeprowadzką. Drukarka 3D, biurko, monitory, robot, hulajnoga i więcej. Odbiór w Warszawie.",
+      "metaDescription": "Garażówka w Warszawie: drukarka 3D, biurko, monitory, robot, hulajnoga i więcej. Odbiór w Warszawie, ceny do negocjacji.",
       "ogTitle": "Garażówka w Warszawie",
       "ogDescription": "Odbiór w Warszawie, ceny do negocjacji.",
       "skip": "Przejdź do rzeczy",
-      "heroTitle": "<span class=\"line\">Dostałem bana</span><span class=\"line\">na <em>OLX</em><span class=\"accent\">.</span><span class=\"hero-why\"><button type=\"button\" class=\"hero-why-btn\" aria-describedby=\"hero-why-tip\">why?</button><span class=\"hero-why-tip\" id=\"hero-why-tip\" role=\"tooltip\">Jeden rasistowski schizofrenik zgłosił moje konto na OLX, bo nie chciałem wysłać Reachy Mini Lite paczką. Uznał, że jestem oszustem.</span></span></span>",
-      "heroNote": "Więc zrobiłem tę stronę, żeby sprzedać swoje rzeczy przed przeprowadzką.",
+      "heroTitle": "<span class=\"line\">Garażówka</span><span class=\"line\">w <em>Warszawie</em><span class=\"accent\">.</span></span>",
       "heroFine": "Odbiór w Warszawie · gotówka, BLIK lub Revolut · ceny do negocjacji",
       "stampLabel": "Kończy się za",
       "stampAria": "Ile zostało do końca sprzedaży",
@@ -382,10 +380,10 @@ window.I18N = {
         ]
       },
       "airfryer": {
-        "title": "Frytownica beztłuszczowa",
+        "title": "Air fryer",
         "category": "Kuchnia",
         "condition": "Używany, sprawny",
-        "description": "Frytkownica beztłuszczowa na blat. Gotuje gorącym powietrzem zamiast oleju. Wciąż zapakowana po przeprowadzce.",
+        "description": "Air fryer na blat. Gotuje gorącym powietrzem zamiast oleju. Wciąż w pudełku po przeprowadzce.",
         "marketNote": "średnia półka, 4–5 l",
         "details": []
       },
