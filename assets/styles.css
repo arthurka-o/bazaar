@@ -540,7 +540,6 @@ a { color: inherit; }
   text-transform: none;
   color: var(--ink);
 }
-.sample-note { color: var(--accent-deep); }
 
 /* ---------- item dialog ---------- */
 

@@ -61,7 +61,7 @@ window.I18N = {
     "pl": {
       "siteTitle": "Garażówka w Warszawie",
       "itemTitle": "{item} - {site}",
-      "metaDescription": "Garażówka w Warszawie: drukarka 3D, biurko, monitory, robot, hulajnoga i więcej. Odbiór w Warszawie, ceny do negocjacji.",
+      "metaDescription": "Garażówka w Warszawie: drukarka 3D, biurko stojące, monitory, robot, hulajnoga i więcej. Odbiór w Warszawie, ceny do negocjacji.",
       "ogTitle": "Garażówka w Warszawie",
       "ogDescription": "Odbiór w Warszawie, ceny do negocjacji.",
       "skip": "Przejdź do rzeczy",
@@ -82,21 +82,21 @@ window.I18N = {
       "whatsLeft": "Co zostało?",
       "count": "{n} rzeczy",
       "countOne": "1 rzecz",
-      "emptyTitle": "Rzeczy jeszcze się pakują.",
-      "emptyBody": "Wystawiam je po kolei, jak przekopuję mieszkanie, więc zajrzyj tu później.",
+      "emptyTitle": "Rzeczy jeszcze się nie spakowały.",
+      "emptyBody": "Wystawiam je po kolei, w miarę jak przekopuję kolejne szafy, więc zajrzyj tu później.",
       "photoSoon": "zdjęcie wkrótce",
       "thing": "Rzecz",
       "misc": "Różne",
       "priceOnRequest": "Cena do ustalenia",
       "free": "Gratis",
-      "wasPrice": "cena, od której zaczynaliśmy",
+      "wasPrice": "pierwsza cena",
       "itemNo": "Nr {n}",
       "productPage": "Strona produktu",
       "emailCta": "Napisz maila",
       "instagramCta": "Napisz na Instagramie",
-      "emailSubject": "Kupuję: {title}",
-      "emailBody": "Cześć! Chcę kupić \"{title}\"{price}. Czy nadal dostępne?\n\n{url}",
-      "dmText": "Cześć! Piszę w sprawie: \"{title}\"{price}. Czy nadal dostępne? {url}",
+      "emailSubject": "Chcę kupić: {title}",
+      "emailBody": "Cześć! Chcę kupić \"{title}\"{price}. Czy nadal aktualne?\n\n{url}",
+      "dmText": "Cześć! Piszę w sprawie: \"{title}\"{price}. Czy nadal aktualne? {url}",
       "sold": "Sprzedane",
       "reserved": "Zarezerwowane",
       "close": "Zamknij",
@@ -109,7 +109,7 @@ window.I18N = {
       "marketTypical": "Typowa cena",
       "marketDefault": "Cena rynkowa",
       "contactEmail": "E-mail",
-      "footerStrong": "Wyprzedaż.",
+      "footerStrong": "Garażówka.",
       "footerCity": "Warszawa.",
       "footerNote": "Bez wysyłki · bez zwrotów · weź busa",
       "langLabel": "Język"
@@ -120,7 +120,7 @@ window.I18N = {
       "prusa-core-one": {
         "title": "Drukarka 3D Prusa Core One, pełny zestaw i dodatki",
         "category": "Narzędzia",
-        "condition": "Używany, drukuje codziennie",
+        "condition": "Używana, drukuje codziennie",
         "description": "Złożona, zamknięta drukarka CoreXY, sprzedaję całość jednym zestawem, bo się przeprowadzam. Do pełnego zestawu dorzucam: suszarkę do filamentu Creality, stos PETG i PLA (część otwarta, część zafoliowana) w szczelnych pojemnikach, dodatkową płytę stołu, zapasową mosiężną dyszę 0,25 mm, cążki i szczypce, no i pudła.",
         "marketNote": "zestaw złożony na prusa3d.pl",
         "details": [
@@ -142,7 +142,7 @@ window.I18N = {
         "title": "Robot Reachy Mini Lite",
         "category": "Elektronika",
         "condition": "Jak nowy",
-        "description": "Humanoid na biurko od Pollen Robotics, open source. 9 serw, głowa 6-DOF, kamera szerokokątna 12 MP, 4 mikrofony, głośnik 5 W. Działa z własnego komputera przez USB-C. Sprzedaję, bo ma dużo ruchomych części i boję się go wieźć przy przeprowadzce.",
+        "description": "Humanoid na biurko od Pollen Robotics, open source. 9 serw, głowa 6-DOF, kamera szerokokątna 12 MP, 4 mikrofony, głośnik 5 W. Działa z własnego komputera przez USB-C. Sprzedaję, bo ma dużo ruchomych części i boję się go przewozić przy przeprowadzce.",
         "marketNote": "bez VAT i wysyłki, do 90 dni oczekiwania",
         "details": [
           {
@@ -162,7 +162,7 @@ window.I18N = {
       "flexispot-desk": {
         "title": "Biurko stojące FlexiSpot, 160 × 80 cm",
         "category": "Meble",
-        "condition": "Używany, dobry",
+        "condition": "Używane, dobre",
         "description": "Elektryczne biurko stojące na czteronożnej ramie E2Q z białym blatem E7Q. Dwa silniki, pamięć ustawień, pracuje cicho. Pierwsze zdjęcie przy 73 cm, ostatnie przy 104 cm. Biurko podnosi się do 123 cm, czyli około 125 cm do powierzchni blatu.",
         "marketNote": "rama E2Q na flexispot.pl",
         "details": [
@@ -201,8 +201,8 @@ window.I18N = {
         "title": "Monitor ultrawide Samsung CJ79 34″ z lampką FunLicht",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolity czerwony, niebieski i gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka i lampka na monitor FunLicht Glow, zamontowana na górze ekranu - listwa z czujnikiem ruchu, więc sama się włącza i wyłącza, a temperaturę barwy i jasność ustawia się płynnie.",
-        "marketNote": "widełki 850–1400 zł",
+        "description": "34-calowy zakrzywiony ultrawide, 3440 × 1440 przy 100 Hz, matryca VA. Na zdjęciach jednolite czerwone i niebieskie tło oraz gra — matryca jest czysta. Thunderbolt 3, HDMI i DisplayPort. W zestawie podstawka i lampka na monitor FunLicht Glow, zamontowana na górze ekranu - listwa z czujnikiem ruchu, więc sama się włącza i wyłącza, a temperaturę barwy i jasność ustawia się płynnie.",
+        "marketNote": "widełki 850–1 400 zł",
         "details": [
           {
             "label": "Model",
@@ -226,8 +226,8 @@ window.I18N = {
         "title": "Monitor gamingowy HP OMEN X 27 z lampką Xiaomi",
         "category": "Elektronika",
         "condition": "Używany, bez martwych pikseli",
-        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolity czerwony, niebieski i gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampa Xiaomi Mi Computer Monitor Light Bar z pilotem bezprzewodowym i ładowalnymi bateriami, zamontowana na górze ekranu.",
-        "marketNote": "sztuka z outletu w Neonet, 1035 zł",
+        "description": "27-calowy monitor gamingowy QHD 240 Hz, matryca TN, 1 ms. Na zdjęciach jednolite czerwone i niebieskie tło oraz gra. Szybki i czysty, podstawka jest trochę toporna. W zestawie lampa Xiaomi Mi Computer Monitor Light Bar z pilotem bezprzewodowym i ładowalnymi bateriami, zamontowana na górze ekranu.",
+        "marketNote": "sztuka z outletu w Neonet, 1 035 zł",
         "details": [
           {
             "label": "Model",
@@ -263,7 +263,7 @@ window.I18N = {
       "flkey-mini": {
         "title": "Klawiatura MIDI Novation FLkey Mini",
         "category": "Muzyka",
-        "condition": "Używany, w pudełku",
+        "condition": "Używana, w pudełku",
         "description": "25-klawiszowa kompaktowa klawiatura MIDI zrobiona pod FL Studio: pady, gałki, transport i tryby scale/chord. W zestawie pudełko i przejściówka USB-C.",
         "marketNote": "nowy w djshop.pl, 450 zł",
         "details": [
@@ -276,8 +276,8 @@ window.I18N = {
       "keychron-m5": {
         "title": "Mysz bezprzewodowa Keychron M5",
         "category": "Elektronika",
-        "condition": "Używany, w pudełku",
-        "description": "Pionowa mysz ergonomiczna, kąt 47°, biała. Kółko pod kciukiem przewija w bok. Sensor PixArt 3950, odpytywanie 8 kHz, 2,4 GHz albo Bluetooth, albo przewód USB-C. W zestawie pudełko.",
+        "condition": "Używana, w pudełku",
+        "description": "Pionowa mysz ergonomiczna, kąt 47°, biała. Kółko pod kciukiem przewija w bok. Sensor PixArt 3950, polling 8 kHz, 2,4 GHz albo Bluetooth, albo przewód USB-C. W zestawie pudełko.",
         "marketNote": "biała M5 8K na keychronpoland.com",
         "details": [
           {
@@ -299,7 +299,7 @@ window.I18N = {
         "category": "Dom",
         "condition": "Używany, sprawny",
         "description": "Przenośna klimatyzacja pokojowa, model AM-H12A4/LBR1-EU. Chłodzi i grzeje, 3,5 kW chłodzenia, 3,3 kW grzania, przepływ powietrza 410 m³/h. W zestawie rura do okna i zapasowy filtr. Ciężka, przyjedź autem.",
-        "marketNote": "egzemplarz wystawowy w marax.pl, 1399 zł",
+        "marketNote": "egzemplarz wystawowy w marax.pl, 1 399 zł",
         "details": [
           {
             "label": "Model",
@@ -318,8 +318,8 @@ window.I18N = {
       "scanovus": {
         "title": "Automatyczna prasowalnica Scanovus",
         "category": "Dom",
-        "condition": "Używany, działa",
-        "description": "Prasowalnica na blat. Rozciągasz na niej wilgotną koszulę, przypinasz i po 8 do 12 minutach jest sucha i wyprasowana. Radzi sobie też ze spodniami i suszy buty.",
+        "condition": "Używana, działa",
+        "description": "Prasowalnica na blat. Rozciągasz na niej wilgotną koszulę, przypinasz i po 8–12 minutach jest sucha i wyprasowana. Radzi sobie też ze spodniami i suszy buty.",
         "marketNote": "sklep w UE",
         "details": [
           {
@@ -331,8 +331,8 @@ window.I18N = {
       "electric-scooter": {
         "title": "Hulajnoga elektryczna HX X9 Max",
         "category": "Mobilność",
-        "condition": "Używany, jeździ",
-        "description": "Składana hulajnoga 48 V, wersja X9 Max z silnikiem 550 W. Wyświetlacz cyfrowy, światła przednie i tylne, opony 10 cali, wymienny akumulator 15,6 Ah. Akumulator trzyma, jeździ się dobrze. Wymaga trochę serwisu - klocki hamulcowe są zużyte, więc hamulce nie są tak mocne, jak powinny być. Mimo to jest w porządku, jeźdże na niej codziennie. Dobra na krótkie przejazdy do sklepu albo do metra.",
+        "condition": "Używana, jeździ",
+        "description": "Składana hulajnoga 48 V, wersja X9 Max z silnikiem 550 W. Wyświetlacz cyfrowy, światła przednie i tylne, opony 10 cali, wymienny akumulator 15,6 Ah. Akumulator trzyma, jeździ się dobrze. Wymaga trochę serwisu - klocki hamulcowe są zużyte, więc hamulce nie są tak mocne, jak powinny być. Mimo to jest w porządku, jeżdżę na niej codziennie. Dobra na krótkie przejazdy do sklepu albo do metra.",
         "marketNote": "sklep HXE",
         "details": [
           {
@@ -377,7 +377,7 @@ window.I18N = {
       "edifier-speakers": {
         "title": "Monitory studyjne Edifier MR4, biała para",
         "category": "Audio",
-        "condition": "Używany, sprawny",
+        "condition": "Używane, sprawne",
         "description": "Aktywne monitory studyjne 2.0 w kolorze białym. Głośnik niskotonowy 4 cale i jedwabny tweeter kopułkowy 1 cal, 42 W RMS. Z przodu gniazda AUX i słuchawkowe oraz gałka głośności, z tyłu bas i sopran, wejścia RCA i zbalansowane 6,35 mm. Teraz są podłączone do interfejsu Universal Audio Volt 2, po jednym kablu na kanał - dwa kable 6,35 mm jack-jack dołączam do monitorów. W zestawie kabel głośnikowy i zasilający.",
         "marketNote": "nowe w Media Expert, 349 zł",
         "details": [
@@ -408,10 +408,10 @@ window.I18N = {
         ]
       },
       "airfryer": {
-        "title": "Air fryer",
+        "title": "Frytownica (air fryer)",
         "category": "Kuchnia",
-        "condition": "Używany, działa, z widocznym zużyciem",
-        "description": "Air fryer na blat. Gotuje gorącym powietrzem zamiast oleju. Nie jest w najlepszym stanie i nie ma już pudełka, ale gotuję w nim codziennie.",
+        "condition": "Używana, działa, z widocznym zużyciem",
+        "description": "Frytownica na blat. Gotuje gorącym powietrzem zamiast oleju. Nie jest w najlepszym stanie i nie ma już pudełka, ale gotuję w niej codziennie.",
         "marketNote": "średnia półka, 4–5 l",
         "details": []
       },
@@ -419,7 +419,7 @@ window.I18N = {
         "title": "Waga Xiaomi Mi Body Composition Scale 2",
         "category": "Dom",
         "condition": "Używana, działa",
-        "description": "Waga Xiaomi Mi Body Composition Scale 2, 30 × 30 cm, szklana tarcza. Łączy się z telefonem przez Bluetooth i synchronizuje się z aplikacją Mi Home. Baterie w niej są moje, ładowalne - dołączam je do wagi. Stała w sypialni, a nie w łazience, więc nie ma w niej wilgoci.",
+        "description": "Waga Xiaomi Mi Body Composition Scale 2, 30 × 30 cm, szklana powierzchnia. Łączy się z telefonem przez Bluetooth i synchronizuje się z aplikacją Mi Home. Baterie w niej są moje, ładowalne - dołączam je do wagi. Stała w sypialni, a nie w łazience, więc nie ma w niej wilgoci.",
         "marketNote": "nowa w mi.com, 109 zł, używane 50–80 zł",
         "details": [
           {

@@ -413,6 +413,5 @@
   renderContact();
   renderGrid();
   $("#year").textContent = String(seller.movingDate ? new Date(seller.movingDate).getFullYear() : new Date().getFullYear());
-  if (items.some((item) => item.sample)) $("#sample-note").hidden = false;
   syncRoute();
 })();
