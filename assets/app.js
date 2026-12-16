@@ -126,24 +126,6 @@
 
   /* ---------- the seller bits ---------- */
 
-  function renderCountdown() {
-    const card = $("#stamp-card");
-    const el = $("#countdown");
-    if (!card || !el) return;
-    if (!seller.movingDate) { card.remove(); return; }
-    const end = new Date(`${seller.movingDate}T23:59:59`);
-    if (Number.isNaN(end.getTime())) { card.remove(); return; }
-    const days = Math.ceil((end.getTime() - Date.now()) / 86400000);
-    if (days > 1) el.textContent = t("days", { n: days });
-    else if (days === 1) el.textContent = t("oneDay");
-    else if (days === 0) el.textContent = t("today");
-    else el.textContent = t("moved");
-    if (days < 0) {
-      const label = card.querySelector(".label");
-      if (label) label.textContent = t("saleClosed");
-    }
-  }
-
   function tickerPhrases() {
     const translated = t("ticker");
     if (Array.isArray(translated) && translated.length) return translated;
@@ -354,7 +336,6 @@
     } catch { /* ignore */ }
     loadCatalogue();
     applyStatic();
-    renderCountdown();
     renderTicker();
     renderGrid();
     syncRoute();
@@ -408,10 +389,9 @@
   ui = uiDict[lang] || {};
   loadCatalogue();
   applyStatic();
-  renderCountdown();
   renderTicker();
   renderContact();
   renderGrid();
-  $("#year").textContent = String(seller.movingDate ? new Date(seller.movingDate).getFullYear() : new Date().getFullYear());
+  $("#year").textContent = String(new Date().getFullYear());
   syncRoute();
 })();

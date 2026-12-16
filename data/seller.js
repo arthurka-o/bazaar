@@ -2,7 +2,6 @@
 window.SELLER = {
   name: "Arthur",
   city: "Warsaw",            // appears in the pickup notes
-  movingDate: "2026-12-28",   // YYYY-MM-DD - drives the countdown; "" hides it
   currency: "PLN",           // ISO code: USD, EUR, GBP, ...
   locale: "pl-PL",           // controls how prices are formatted
   contact: {
