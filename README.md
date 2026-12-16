@@ -3,7 +3,7 @@
 A static moving-sale catalogue, served at `bazaar.arthurka.eu` by GitHub Pages from `main`.
 Open `index.html` locally, or put the folder on any static host.
 
-- `data/seller.js` - name, city, contact links, currency, moving date.
+- `data/seller.js` - name, city, contact links, currency.
 - `data/i18n.js` - the interface strings for each language and the Polish item copy, keyed by item id.
 - `data/items.js` - the catalogue: one object per item, with a template comment at the top.
 - `images/items/` - item photos, 1600 px WebP. The name matches the `photos` list, e.g. `prusa-core-one-1.webp`.
