@@ -518,7 +518,7 @@ window.ITEMS = [
     marketNote: "new one at amazon.pl, 310,89 zł",
     marketSource: "https://www.amazon.pl/PINE64-%E2%80%8EPINECIL-BB2-PINECIL-przeno%C5%9Bna-lutownica/dp/B096X6SG13",
     productUrl: "https://www.amazon.pl/PINE64-%E2%80%8EPINECIL-BB2-PINECIL-przeno%C5%9Bna-lutownica/dp/B096X6SG13",
-    description: "Smart mini soldering iron from Pine64 - the Pinecil BB2, the version that came before the V2 you find in the shops now. A small iron you plug into any USB-C charger or power bank, so there is no mains cable to drag around. There is a little screen on it and two buttons: you set the temperature and the iron holds it. It heats up in seconds. The conical tip comes off with a single screw, and in the photo there is a spare tip next to it. It comes with its original box.",
+    description: "Smart mini soldering iron from Pine64 - the Pinecil BB2. A small iron you plug into any USB-C charger or power bank, so there is no mains cable to drag around. There is a little screen on it and two buttons: you set the temperature and the iron holds it. It heats up in seconds. The conical tip comes off with a single screw, and in the photo there is a spare tip next to it. It comes with its original box.",
     photos: [
       "images/items/pinecil-1.webp",
     ],
