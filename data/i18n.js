@@ -534,7 +534,7 @@ window.I18N = {
         "title": "Stepper",
         "category": "Fitness",
         "condition": "Używany",
-        "description": "Składany mini stepper - pedały składają się płasko do ramy, więc stawia się go na boku w rogu. GyMex, niebieska metalowa rama, czarne pedały z wypustkami antypoślizgowymi i mały wyświetlacz na rączce. Naciskasz piętami i chodzisz w miejscu. Dobre do domowej siłowni albo pod biurko.",
+        "description": "Mini stepper - GyMex, niebieska metalowa rama, czarne pedały z wypustkami antypoślizgowymi i mały wyświetlacz na rączce. Naciskasz piętami i chodzisz w miejscu. Dobre do domowej siłowni albo pod biurko.",
         "marketNote": "podstawowy mini stepper",
         "details": [
           {
@@ -544,10 +544,6 @@ window.I18N = {
           {
             "label": "Wyświetlacz",
             "value": "mały ekran na rączce"
-          },
-          {
-            "label": "Składanie",
-            "value": "pedały składają się na płasko"
           }
         ]
       }

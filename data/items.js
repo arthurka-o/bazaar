@@ -387,14 +387,13 @@ window.ITEMS = [
     marketBasis: "typical",
     marketNote: "basic mini stepper",
     marketSource: "https://www.mediaexpert.pl/sport-i-rekreacja/fitness-i-silownia/steppery-i-twistery/stepper-hms-s3033-mini-skosny-z-linkami-zielony",
-    description: "Folding mini stepper - the pedals fold flat against the frame, so it stands on its side in a corner. GyMex, blue metal frame, black pedals with a raised non-slip surface and a small display on the handle. Push down with your heels and walk in place. Good for a home gym or under the desk.",
+    description: "Mini stepper - GyMex, blue metal frame, black pedals with a raised non-slip surface and a small display on the handle. Push down with your heels and walk in place. Good for a home gym or under the desk.",
     photos: [
       "images/items/stepper-1.webp",
     ],
     details: [
       { label: "Brand", value: "GyMex" },
       { label: "Display", value: "small screen on the handle" },
-      { label: "Folds", value: "pedals fold flat" },
     ],
   },
   {
