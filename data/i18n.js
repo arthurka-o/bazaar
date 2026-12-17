@@ -485,10 +485,10 @@ window.I18N = {
         ]
       },
       "ifixit-project-tray": {
-        "title": "Mata magnetyczna iFixit FixMat z narzędziami",
+        "title": "Mata magnetyczna iFixit FixMat",
         "category": "Narzędzia",
         "condition": "Używana, w dobrym stanie",
-        "description": "Mata magnetyczna iFixit FixMat. W zestawie szpikulec, pęsetka i szczoteczka.",
+        "description": "Mata magnetyczna iFixit FixMat. W zestawie pisak suchościeralny z końcówką 0,5 mm.",
         "marketNote": "nowa u botland.com.pl, 152,50 zł",
         "details": [
           {
@@ -501,7 +501,7 @@ window.I18N = {
           },
           {
             "label": "W komplecie",
-            "value": "szpikulec, pęsetka, szczoteczka"
+            "value": "pisak suchościeralny 0,5 mm"
           }
         ]
       },
