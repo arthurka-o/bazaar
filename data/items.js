@@ -484,7 +484,7 @@ window.ITEMS = [
   },
   {
     id: "ifixit-project-tray",
-    title: "iFixit FixMat magnetic project tray with tools",
+    title: "iFixit FixMat magnetic project tray",
     category: "Tools",
     condition: "Used, good",
     status: "available",
@@ -496,14 +496,14 @@ window.ITEMS = [
     marketNote: "new one at botland.com.pl, 152,50 zł",
     marketSource: "https://botland.com.pl/pozostale-narzedzia/25850-ifixit-fixmat-magnetyczna-mata-serwisowa-z-tablica-suchoscieralna-if145-491-1-0856235006818.html",
     productUrl: "https://botland.com.pl/pozostale-narzedzia/25850-ifixit-fixmat-magnetyczna-mata-serwisowa-z-tablica-suchoscieralna-if145-491-1-0856235006818.html",
-    description: "iFixit FixMat magnetic project tray. Comes with a spudger, tweezers and a brush.",
+    description: "iFixit FixMat magnetic project tray. Comes with a 0.5 mm dry-erase pen.",
     photos: [
       "images/items/ifixit-tray-1.webp",
     ],
     details: [
       { label: "Maker", value: "iFixit" },
       { label: "Model", value: "FixMat" },
-      { label: "With", value: "spudger, tweezers, brush" },
+      { label: "With", value: "0.5 mm dry-erase pen" },
     ],
   },
   {
