@@ -168,6 +168,7 @@ window.ITEMS = [
     category: "Electronics",
     condition: "Used, boxed",
     status: "available",
+    hidden: true,
     productUrl: "https://flipper.net/products/flipper-zero",
     price: 360,
     marketPrice: 820,
