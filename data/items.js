@@ -263,6 +263,7 @@ window.ITEMS = [
     status: "available",
     productUrl: "https://scanovus.com/en/products/automatic-ironing-machine",
     price: 240,
+    wasPrice: 500,
     marketPrice: 730,
     marketBasis: "new",
     marketEuro: 165,
