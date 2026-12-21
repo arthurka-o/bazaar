@@ -8,6 +8,7 @@ window.SELLER = {
     whatsapp: "",            // full link, e.g. "https://wa.me/491701234567"
     telegram: "https://t.me/arthurka_o",   // full link
     instagram: "https://instagram.com/arthurka_o", // full link
+    marketplace: "https://www.facebook.com/marketplace/profile/100088857205748/", // full link
     email: "buy@arthurka.eu",              // plain address
   },
   ticker: [
