@@ -160,6 +160,7 @@
     if (contact.whatsapp) links.push({ label: "WhatsApp", href: contact.whatsapp, external: true });
     if (contact.telegram) links.push({ label: "Telegram", href: contact.telegram, external: true });
     if (contact.instagram) links.push({ label: "Instagram", href: contact.instagram, external: true });
+    if (contact.marketplace) links.push({ label: "Facebook Marketplace", href: contact.marketplace, external: true });
     if (contact.email) links.push({ label: t("contactEmail"), href: `mailto:${contact.email}` });
     if (!links.length) return;
     $("#contact-links").innerHTML = links
@@ -251,6 +252,9 @@
     }
     if (contact.instagram) {
       buttons.push(`<a class="btn btn-outline" href="${escapeHTML(contact.instagram)}" target="_blank" rel="noopener">${escapeHTML(t("instagramCta"))} <span aria-hidden="true">→</span></a>`);
+    }
+    if (contact.marketplace) {
+      buttons.push(`<a class="btn btn-outline" href="${escapeHTML(contact.marketplace)}" target="_blank" rel="noopener">${escapeHTML(t("marketplaceCta"))} <span aria-hidden="true">→</span></a>`);
     }
     return buttons.length ? `<div class="detail-cta">${buttons.join("")}</div>` : "";
   }
