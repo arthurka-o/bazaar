@@ -31,7 +31,6 @@ window.ITEMS = [
       "images/items/prusa-core-one-2.webp",
       "images/items/prusa-core-one-3.webp",
       "images/items/prusa-core-one-4.webp",
-      "images/items/prusa-core-one-5.webp",
       "images/items/prusa-core-one-6.webp",
       "images/items/prusa-core-one-7.webp",
     ],
