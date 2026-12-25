@@ -19,7 +19,7 @@ window.ITEMS = [
     condition: "Used, printing daily",
     status: "available",
     productUrl: "https://www.prusa3d.com/pl/produkt/prusa-core-one/",
-    price: 2800,
+    price: 3000,
     wasPrice: 4500,
     marketPrice: 5990,
     marketBasis: "new",
